@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home · Paper Radar</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><nav><span class="brand">Paper Radar</span><a href="index.html" class="active">Home</a><a href="explorer.html">Explorer</a><a href="icml-2026.html">ICML 2026 picks</a><a href="neurips-2026.html">NeurIPS 2026 picks</a><a href="trends.html">Trends 2024 to 2026</a></nav></header>
+<main>
+
+<h1>Paper Radar: ICML and NeurIPS 2026</h1>
+<p class="lede">Accepted papers from ICML 2026 and NeurIPS 2026 that matter for diffuse optical tomography, fNIRS and fMRI, inverse problems, neural operators, brain encoding, representation alignment, JEPA and world models. 1,920 papers made the cut out of 15,736 accepted, each with a category, a 0 to 5 usefulness score and its abstract. 160 of them are hand-picked with a note on why.</p>
+<div class="cards">
+  <div class="card"><h3><a href="explorer.html">Explorer</a></h3><p>Search and filter all 1,920 papers by venue, category, oral or spotlight, score and keyword. Filters live in the URL, so you can bookmark a view.</p></div>
+  <div class="card"><h3><a href="icml-2026.html">ICML 2026 picks</a></h3><p>Top 20 ranked, topic sections, award winners, and every paper scored 3 or higher.</p></div>
+  <div class="card"><h3><a href="neurips-2026.html">NeurIPS 2026 picks</a></h3><p>Top 20 ranked, topic sections including JEPA and RL ranked on their own, and every paper scored 3 or higher.</p></div>
+  <div class="card"><h3><a href="trends.html">Trends 2024 to 2026</a></h3><p>Acceptance rates, field-wide topic shares and your areas across six conference years.</p></div>
+</div>
+<h2>Quick views</h2>
+<ul><li><a href="explorer.html?picked=1&sort=picks">Every hand-picked paper, ranked first</a></li><li><a href="explorer.html?cat=neuro_data&hl=1&sort=tier">Brain and neural data, orals and spotlights</a></li><li><a href="explorer.html?cat=inverse_imaging">Inverse problems and imaging</a></li><li><a href="explorer.html?cat=diffusion_prior">Diffusion priors and guidance</a></li><li><a href="explorer.html?cat=operator_pde">Neural operators and PDEs</a></li><li><a href="explorer.html?q=jepa">Anything mentioning JEPA</a></li><li><a href="explorer.html?sort=cites">Most cited so far</a></li></ul>
+<h2>Top 5 at ICML 2026</h2>
+<ol><li><a href="https://icml.cc/virtual/2026/poster/62549">Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance</a><br><span class='lede' style='font-size:.9rem'>DOT has no big in-domain image set to train a prior on. This paper shows when a mismatched diffusion prior still works (informative measurements) and when it fails. DOT sits near the failure end, so read it for the limits.</span></li><li><a href="https://icml.cc/virtual/2026/poster/63341">Normalization-equivariant Diffusion Models: Learning Posterior Samplers From Noisy And Partial Measurements</a><br><span class='lede' style='font-size:.9rem'>Learns a diffusion prior from noisy, incomplete measurements through one operator, with no clean images. That is the ground-truth-free setting of your gtfree-dot repo.</span></li><li><a href="https://icml.cc/virtual/2026/poster/67046">Position: AI for Science Should Treat Measurement-to-Dataset Pipelines as Inference Components</a><br><span class='lede' style='font-size:.9rem'>Argues that reconstruction and preprocessing pipelines are part of the inference, not fixed data. Their neuroscience audit finds about 0.0004% of results survive a cross-dataset stability test. Directly relevant to defending your DOT-fMRI preprocessing choices.</span></li><li><a href="https://icml.cc/virtual/2026/poster/63002">Bayesian model selection and misspecification testing in imaging inverse problems only from noisy and partial measurements</a><br><span class='lede' style='font-size:.9rem'>Picks between priors or forward models and detects misspecification with no ground truth, by splitting the measurements (data fission) and cross-validating. Works with diffusion and plug-and-play samplers. Use it to compare head models or optical-property assumptions.</span></li><li><a href="https://icml.cc/virtual/2026/poster/61249">Scaling Vision Transformers for Functional MRI with Flat Maps</a><br><span class='lede' style='font-size:.9rem'>CortexMAE: masked-autoencoder ViTs on cortical flat maps from 2.1K hours of open fMRI, plus the Brainmarks benchmark. Flat maps beat parcels and volumes, yet a plain functional-connectivity baseline still matches every model on trait prediction. DOT sees cortex, so flat maps suit it too.</span></li></ol>
+<h2>Top 5 at NeurIPS 2026</h2>
+<ol><li><a href="https://neurips.cc/virtual/2026/poster/139300">fNIRSAtlas: A Large-Scale Benchmark for Functional Near-Infrared Spectroscopy Classification</a><br><span class='lede' style='font-size:.9rem'>The only fNIRS paper at either venue this year: 23 tasks from 19 public datasets with a raw-to-evaluation pipeline. Your modality now has an ML benchmark, and deep models trained on small data held up poorly on it.</span></li><li><a href="https://neurips.cc/virtual/2026/poster/149376">Neural Field Thermal Tomography: A Differentiable Physics Framework for Non-Destructive Evaluation</a><br><span class='lede' style='font-size:.9rem'>Hard-constrained neural field plus a differentiable implicit heat solver with adjoint gradients for 3D inverse heat conduction. The heat equation is the same parabolic diffusion operator as the diffusion approximation in DOT, so the recipe ports almost line for line.</span></li><li><a href="https://neurips.cc/virtual/2026/poster/149570">When to Align, When to Predict: A Phase Diagram for Multimodal Learning</a><br><span class='lede' style='font-size:.9rem'>Phase diagram for when cross-modal alignment (CLIP-style) or cross-modal prediction recovers shared signal under correlated nuisance (Balestriero). Answers the design question for DOT to fMRI before you train anything.</span></li><li><a href="https://neurips.cc/virtual/2026/poster/139158">PosteriorBench: From Point Estimates to Posterior Matching in Evaluating Generative Inverse Solvers</a><br><span class='lede' style='font-size:.9rem'>Benchmark that scores generative inverse solvers against reference posteriors from MCMC, including a light-transport task (Anandkumar). The evaluation protocol a diffusion-prior DOT paper would need.</span></li><li><a href="https://neurips.cc/virtual/2026/poster/155412">BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation</a><br><span class='lede' style='font-size:.9rem'>Oral. Diffusion model that generates future whole-brain 4D fMRI conditioned on structural MRI and recent connectivity, trained on 22 datasets.</span></li></ol>
+<h2 id="other-places-to-browse-the-full-proceedings">Other places to browse the full proceedings</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Site</th>
+<th>What it gives you</th>
+<th>Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/papers.html">ICML 2026 papers (official)</a></td>
+<td>Every accepted paper with abstract, poster, video and OpenReview link; search</td>
+<td>All 6,628</td>
+</tr>
+<tr>
+<td><a href="https://gisbi-kim.github.io/icml2026-explorer">ICML 2026 Paper Explorer</a></td>
+<td>Filter by oral/spotlight and topic, search abstracts; built from the official data</td>
+<td>All</td>
+</tr>
+<tr>
+<td><a href="https://atlas.scime.ai/venues/icml-2026">scime Paper Atlas, ICML 2026</a></td>
+<td>20 research areas split into subtopics, each area's share change vs 2025, interactive map</td>
+<td>6,341 indexed</td>
+</tr>
+<tr>
+<td><a href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">ICML 2026 awards</a></td>
+<td>The 2 outstanding papers and 5 honorable mentions, with committee reasoning</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/papers.html">NeurIPS 2026 papers (official)</a></td>
+<td>Official listing: 7,895 main track, 971 Evaluations &amp; Datasets, 137 position papers</td>
+<td>All</td>
+</tr>
+<tr>
+<td><a href="https://flecomet.github.io/neurips-explorer/">NeurIPS 2026 Explorer</a></td>
+<td>SPECTER2 map where clusters are topics; per-paper 6 nearest neighbours; save a reading list as CSV or Markdown</td>
+<td>9,110</td>
+</tr>
+<tr>
+<td><a href="https://jalammar.github.io/neurips_2026/">What is NeurIPS 2026 asking?</a> (Jay Alammar)</td>
+<td>LLM-written plain-language summaries, papers grouped by the question they ask, per-area maps</td>
+<td>All</td>
+</tr>
+<tr>
+<td><a href="https://atlas.scime.ai/venues/neurips-2026">scime Paper Atlas, NeurIPS 2026</a></td>
+<td>Same area and trend view as for ICML</td>
+<td>6,080 indexed</td>
+</tr>
+</tbody>
+</table></div>
+<h2>How the scores were made</h2>
+<p>Keyword prefilter over titles and abstracts plus every oral and spotlight, then an LLM judge that gave each paper a category and a 0 to 5 usefulness score for a neuroengineering reader working on DOT, fNIRS and fMRI. The top lists and notes were written by hand after reading the abstracts. Details are at the bottom of each picks page; the markdown sources are in <a href="https://github.com/AmitSubhash/paper-radar/tree/main/reports">reports/</a>.</p>
+
+<footer>Built 2026-12-06 from the official ICML and NeurIPS listings. Rankings are one reader's judgment from abstracts; check the paper before you cite it.</footer>
+</main>
+
+</body>
+</html>

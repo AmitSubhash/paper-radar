@@ -1,0 +1,2048 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ICML 2026 picks · Paper Radar</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><nav><span class="brand">Paper Radar</span><a href="index.html">Home</a><a href="explorer.html">Explorer</a><a href="icml-2026.html" class="active">ICML 2026 picks</a><a href="neurips-2026.html">NeurIPS 2026 picks</a><a href="trends.html">Trends 2024 to 2026</a></nav></header>
+<main>
+<h1 id="icml-2026-papers-for-amit">ICML 2026 papers for Amit</h1>
+<p>Compiled 2026-12-06 from the official ICML 2026 listing: 6,628 accepted papers (5,993 posters, 574 spotlights of which 168 are orals, and 61 listed without a decision label). Citation counts are from Semantic Scholar on 2026-12-06.</p>
+<p>No ICML 2026 title or abstract mentions fNIRS, NIRS, near-infrared, diffuse optical, optical tomography, hemoglobin, or neonates. DOT is open ground at this venue; every pick below is borrowed from a neighbouring field.</p>
+<h2 id="where-to-browse-icml-and-neurips-2026-by-topic">Where to browse ICML and NeurIPS 2026 by topic</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Site</th>
+<th>What it gives you</th>
+<th>Coverage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/papers.html">ICML 2026 papers (official)</a></td>
+<td>Every accepted paper with abstract, poster, video and OpenReview link; search</td>
+<td>All 6,628</td>
+</tr>
+<tr>
+<td><a href="https://gisbi-kim.github.io/icml2026-explorer">ICML 2026 Paper Explorer</a></td>
+<td>Filter by oral/spotlight and topic, search abstracts; built from the official data</td>
+<td>All</td>
+</tr>
+<tr>
+<td><a href="https://atlas.scime.ai/venues/icml-2026">scime Paper Atlas, ICML 2026</a></td>
+<td>20 research areas split into subtopics, each area's share change vs 2025, interactive map</td>
+<td>6,341 indexed</td>
+</tr>
+<tr>
+<td><a href="https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/">ICML 2026 awards</a></td>
+<td>The 2 outstanding papers and 5 honorable mentions, with committee reasoning</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/papers.html">NeurIPS 2026 papers (official)</a></td>
+<td>Official listing: 7,895 main track, 971 Evaluations &amp; Datasets, 137 position papers</td>
+<td>All</td>
+</tr>
+<tr>
+<td><a href="https://flecomet.github.io/neurips-explorer/">NeurIPS 2026 Explorer</a></td>
+<td>SPECTER2 map where clusters are topics; per-paper 6 nearest neighbours; save a reading list as CSV or Markdown</td>
+<td>9,110</td>
+</tr>
+<tr>
+<td><a href="https://jalammar.github.io/neurips_2026/">What is NeurIPS 2026 asking?</a> (Jay Alammar)</td>
+<td>LLM-written plain-language summaries, papers grouped by the question they ask, per-area maps</td>
+<td>All</td>
+</tr>
+<tr>
+<td><a href="https://atlas.scime.ai/venues/neurips-2026">scime Paper Atlas, NeurIPS 2026</a></td>
+<td>Same area and trend view as for ICML</td>
+<td>6,080 indexed</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="top-20-ranked">Top 20, ranked</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Paper</th>
+<th>Who</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why it matters to you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://icml.cc/virtual/2026/poster/62549">Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance</a> · <a href="https://arxiv.org/abs/2601.22443">arXiv</a></td>
+<td>Jia, Wang (Rutgers, Duke)</td>
+<td>Spotlight</td>
+<td>7</td>
+<td>DOT has no big in-domain image set to train a prior on. This paper shows when a mismatched diffusion prior still works (informative measurements) and when it fails. DOT sits near the failure end, so read it for the limits.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://icml.cc/virtual/2026/poster/63341">Normalization-equivariant Diffusion Models: Learning Posterior Samplers From Noisy And Partial Measurements</a> · <a href="https://arxiv.org/abs/2510.11964">arXiv</a></td>
+<td>Tachella, Pereyra, Tamir</td>
+<td>Poster</td>
+<td>3</td>
+<td>Learns a diffusion prior from noisy, incomplete measurements through one operator, with no clean images. That is the ground-truth-free setting of your gtfree-dot repo.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://icml.cc/virtual/2026/poster/67046">Position: AI for Science Should Treat Measurement-to-Dataset Pipelines as Inference Components</a> · <a href="https://arxiv.org/abs/2605.24558">arXiv</a></td>
+<td>Zhan, Yu, Jia</td>
+<td>Poster</td>
+<td>0</td>
+<td>Argues that reconstruction and preprocessing pipelines are part of the inference, not fixed data. Their neuroscience audit finds about 0.0004% of results survive a cross-dataset stability test. Directly relevant to defending your DOT-fMRI preprocessing choices.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://icml.cc/virtual/2026/poster/63002">Bayesian model selection and misspecification testing in imaging inverse problems only from noisy and partial measurements</a> · <a href="https://arxiv.org/abs/2510.27663">arXiv</a></td>
+<td>Pereyra, Liaudat</td>
+<td>Poster</td>
+<td>2</td>
+<td>Picks between priors or forward models and detects misspecification with no ground truth, by splitting the measurements (data fission) and cross-validating. Works with diffusion and plug-and-play samplers. Use it to compare head models or optical-property assumptions.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://icml.cc/virtual/2026/poster/61249">Scaling Vision Transformers for Functional MRI with Flat Maps</a> · <a href="https://arxiv.org/abs/2510.13768">arXiv</a></td>
+<td>Paul Scotti (Sophont)</td>
+<td>Poster</td>
+<td>13</td>
+<td>CortexMAE: masked-autoencoder ViTs on cortical flat maps from 2.1K hours of open fMRI, plus the Brainmarks benchmark. Flat maps beat parcels and volumes, yet a plain functional-connectivity baseline still matches every model on trait prediction. DOT sees cortex, so flat maps suit it too.</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://icml.cc/virtual/2026/poster/60968">Revisiting the Platonic Representation Hypothesis: An Aristotelian View</a> · <a href="https://arxiv.org/abs/2602.14486">arXiv</a></td>
+<td>Brbic (EPFL)</td>
+<td>Poster</td>
+<td>71</td>
+<td>Representational-similarity scores grow with model width and depth alone. A permutation null fixes that, and after calibration most of the claimed global convergence disappears; only local neighbourhoods agree. Run this before claiming DOT and fMRI embeddings align.</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://icml.cc/virtual/2026/poster/63286">Lottery Prior: Randomized Neural Compression for Zero-Shot Inverse Problems</a></td>
+<td>Dragotti, Gündüz (Imperial)</td>
+<td>Oral</td>
+<td>n/a</td>
+<td>Zero-shot inverse solver from a single observation and no training data: a small random-network compression prior with error bounds. A data-free baseline for DOT.</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://icml.cc/virtual/2026/poster/63103">Principled Confidence Estimation for Deep Computed Tomography</a> · <a href="https://arxiv.org/abs/2602.05812">arXiv</a></td>
+<td>Kirschner (ETH, SDSC)</td>
+<td>Poster</td>
+<td>1</td>
+<td>Confidence regions with coverage guarantees for deep CT reconstructions under a log-linear Beer-Lambert model with Poisson noise, and a way to flag hallucinated structure. Rytov-linearized DOT has the same log-linear form.</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://icml.cc/virtual/2026/poster/65072">Real-World Unsupervised Models Generalize to Predict Brain Responses to Out-of-Distribution Stimuli</a></td>
+<td>Xiaoqin Wang (JHU)</td>
+<td>Spotlight</td>
+<td>n/a</td>
+<td>Unsupervised models trained on real-world data beat supervised ones at predicting auditory and visual cortex, and a model trained on infant head-cam video predicts adult visual responses. The developmental angle fits neonatal work.</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://icml.cc/virtual/2026/poster/64681">Mind the State: Towards Unified, Context-Aware EEG-to-fMRI Synthesis</a></td>
+<td>Catie Chang (Vanderbilt)</td>
+<td>Poster</td>
+<td>n/a</td>
+<td>UniEFS synthesizes whole-brain fMRI from EEG across subjects and datasets, using a pretrained fMRI decoder as the spatial prior (Catie Chang's lab). The closest published template for DOT-to-fMRI translation.</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://icml.cc/virtual/2026/poster/65966">SOTAlign: Semi-Supervised Alignment of Unimodal Vision and Language Models via Optimal Transport</a> · <a href="https://arxiv.org/abs/2602.23353">arXiv</a></td>
+<td>Akata (TUM)</td>
+<td>Poster</td>
+<td>6</td>
+<td>Aligns two frozen encoders from a few paired samples plus many unpaired ones using optimal transport. Simultaneous DOT-fMRI gives you that regime: few paired sessions, more unpaired data.</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://icml.cc/virtual/2026/poster/62357">Supervised Guidance Training for Infinite-Dimensional Diffusion Models</a> · <a href="https://arxiv.org/abs/2601.20756">arXiv</a></td>
+<td>Frellsen (DTU), Denker</td>
+<td>Poster</td>
+<td>4</td>
+<td>Diffusion priors over functions, conditioned with an infinite-dimensional Doob h-transform and a simulation-free training loss, shown on PDE inverse problems. The operator-learning view of diffusion priors, which is your thesis framing.</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://icml.cc/virtual/2026/poster/63101">Proximal-IMH: Proximal Posterior Proposals for Independent Metropolis–Hastings with Approximate Operators</a> · <a href="https://arxiv.org/abs/2602.21426">arXiv</a></td>
+<td>Biros (UT Austin)</td>
+<td>Poster</td>
+<td>0</td>
+<td>Corrects samples drawn with a cheap approximate forward operator toward the exact posterior. Maps onto a diffusion-approximation proposal corrected against a Monte Carlo (MCX) forward model.</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="https://icml.cc/virtual/2026/poster/63351">Alignment between Brains and AI: Evidence for Convergent Evolution across Modalities, Scales and Training Trajectories</a> · <a href="https://arxiv.org/abs/2507.01966">arXiv</a></td>
+<td>Yi Zeng (CAS)</td>
+<td>Poster</td>
+<td>7</td>
+<td>630 language and vision models scored against Natural Scenes Dataset fMRI (60M alignment measurements). Better models align better, and alignment early in training predicts later performance.</td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="https://icml.cc/virtual/2026/poster/61497">Cross-Subject Modeling for Widefield Calcium Imaging via Atlas-Aligned Spatiotemporal Tokenization</a> · <a href="https://arxiv.org/abs/2607.09754">arXiv</a></td>
+<td>Shanechi (USC)</td>
+<td>Poster</td>
+<td>3</td>
+<td>WiCAT: a multi-subject model for widefield calcium imaging with atlas-aligned tokens and zero-shot decoding on unseen subjects (Shanechi lab). Widefield is optical cortical imaging, the nearest template for a DOT/fNIRS foundation model.</td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="https://icml.cc/virtual/2026/poster/66317">Iterative Refinement Neural Operators are Learned Fixed-Point Solvers: A Principled Approach to Spectral Bias Mitigation</a> · <a href="https://arxiv.org/abs/2605.24041">arXiv</a></td>
+<td>Yaoqing Yang (Dartmouth)</td>
+<td>Spotlight</td>
+<td>4</td>
+<td>Bolts a learned fixed-point refinement loop onto any pretrained neural operator to recover high frequencies (spectral bias), with a contraction guarantee. Relevant if you train a neural-operator photon-transport surrogate.</td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="https://icml.cc/virtual/2026/poster/61472">Var-JEPA: A Variational Formulation of the Joint-Embedding Predictive Architecture – Bridging Predictive and Generative Self-Supervised Learning</a> · <a href="https://arxiv.org/abs/2603.20111">arXiv</a></td>
+<td>Yau (Oxford)</td>
+<td>Poster</td>
+<td>9</td>
+<td>Recasts JEPA as a variational model: the encoders and predictor act as the posterior and a learned prior. Gives JEPA a likelihood and uncertainty estimates, a clean entry point for your JEPA track.</td>
+</tr>
+<tr>
+<td>18</td>
+<td><a href="https://icml.cc/virtual/2026/poster/61426">Joint-Space Empowerment as a Theory of Dexterous Motor Coordination</a></td>
+<td>Sahani (Gatsby), MyoSuite team</td>
+<td>Spotlight</td>
+<td>n/a</td>
+<td>Joint-space empowerment finds low-dimensional action manifolds for overactuated musculoskeletal control. MyoSuite authors with Maneesh Sahani; ties empowerment (the Eysenbach talk) to motor neuroscience.</td>
+</tr>
+<tr>
+<td>19</td>
+<td><a href="https://icml.cc/virtual/2026/poster/62307">LASER: Learning Active Sensing for Continuum Field Reconstruction</a> · <a href="https://arxiv.org/abs/2604.19355">arXiv</a></td>
+<td>SJTU</td>
+<td>Oral</td>
+<td>0</td>
+<td>Active sensing as a POMDP: a latent world model of the field plus an RL policy that moves sensors to informative spots. The reference to cite if adaptive optode placement ever comes back.</td>
+</tr>
+<tr>
+<td>20</td>
+<td><a href="https://icml.cc/virtual/2026/poster/63614">Brain Networks Should Be Learned, Not Constructed</a></td>
+<td>Cao (Tianjin)</td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Replaces hand-built correlation matrices with a learnable higher-order brain-network representation feeding a simple predictor. Challenges how functional connectivity is usually computed.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="inverse-problems-and-generative-priors">Inverse problems and generative priors</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61248">Saving Foundation Flow-Matching Priors for Inverse Problems</a> · <a href="https://arxiv.org/abs/2511.16520">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>FMPlug: makes foundation flow-matching models competitive as general-purpose priors for inverse problems.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66281">Solving Inverse Problems with Flow-based Models via Model Predictive Control</a> · <a href="https://arxiv.org/abs/2601.23231">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>MPC-Flow: guides a flow prior with model predictive control, avoiding backprop through the whole trajectory.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62767">Trajectory Stitching for Solving Inverse Problems with Flow-Based Models</a> · <a href="https://arxiv.org/abs/2602.08538">arXiv</a></td>
+<td>Poster</td>
+<td>3</td>
+<td>MS-Flow: optimizes intermediate latent states instead of the initial noise, cutting memory for flow-prior inversion (Schönlieb group).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64230">Learning Normalized Energy Models for Linear Inverse Problems</a> · <a href="https://arxiv.org/abs/2605.15487">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Energy-based prior with an explicit normalized density for linear inverse problems; no likelihood approximation (Simoncelli, Guth).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63206">Trainable Nonexpansive Denoisers for Contractive Image Reconstruction</a> · <a href="https://arxiv.org/abs/2607.23347">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Denoisers with a provable global Lipschitz bound, so plug-and-play reconstruction provably converges.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65119">An analytic theory of convolutional neural network inverse problems solvers</a> · <a href="https://arxiv.org/abs/2601.10334">arXiv</a></td>
+<td>Poster</td>
+<td>3</td>
+<td>Analytic MMSE theory of what trained CNN inverse solvers compute, from locality and translation equivariance.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66021">UOTIP: Unbalanced Optimal Transport Map for Unpaired Inverse Problems</a> · <a href="https://arxiv.org/abs/2605.21094">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>Learns reconstruction from unpaired measurements and clean targets with unbalanced optimal transport. Fits simulated targets plus real, unpaired DOT data.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62144">Reference-Free Meta-Learning for Generalized Implicit Neural Representation in Efficient MRI Reconstruction</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Meta-learned implicit-neural-representation initializations for MRI from undersampled data only, no fully sampled references.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64602">FlowPET: Physics-Informed Symplectic Flow Matching for Low-Count PET Reconstruction</a> · <a href="https://arxiv.org/abs/2607.11104">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Physics-informed symplectic flow matching for low-count PET, built to stop weak lesions washing out. Photon-limited, like DOT.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62159">Plug-and-Play Diffusion Meets ADMM: Dual-Variable Coupling for Robust Medical Image Reconstruction</a> · <a href="https://arxiv.org/abs/2602.23214">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>Plug-and-play diffusion plus ADMM to remove the steady-state bias of memoryless PnP solvers in medical reconstruction.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64440">Calibrated Test-Time Guidance for Bayesian Inference</a> · <a href="https://arxiv.org/abs/2602.22428">arXiv</a></td>
+<td>Poster</td>
+<td>6</td>
+<td>Shows common test-time guidance does not sample the true posterior and gives consistent estimators that do.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/68813">Diffusion posterior sampling for simulation-based inference in tall data settings</a> · <a href="https://arxiv.org/abs/2404.07593">arXiv</a></td>
+<td>Poster</td>
+<td>20</td>
+<td>Diffusion posterior sampling for simulation-based inference with many independent observations (Gramfort).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62365">Scalable Simulation-Based Model Inference with Test-Time Complexity Control</a> · <a href="https://arxiv.org/abs/2603.15292">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>PRISM: amortized simulation-based selection over huge families of simulators, with model complexity set at test time. Shown on biophysical models of diffusion MRI (Macke lab).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62217">Training-Free Bayesian Filtering with Generative Emulators</a> · <a href="https://arxiv.org/abs/2605.20028">arXiv</a></td>
+<td>Oral</td>
+<td>6</td>
+<td>Uses diffusion emulators to run an optimal particle filter without retraining. State estimation for time-resolved data (Louppe).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="neural-operators-and-pde-surrogates">Neural operators and PDE surrogates</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62418">Imposing Boundary Conditions on Neural Operators via Learned Function Extensions</a> · <a href="https://arxiv.org/abs/2602.04923">arXiv</a></td>
+<td>Poster</td>
+<td>7</td>
+<td>Conditions neural operators on complex, variable boundary conditions through learned function extensions (Mishra). DOT's diffusion equation has Robin boundaries on an irregular head.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63998">Structure-Preserving Learning Improves Geometry Generalization in Neural PDEs</a> · <a href="https://arxiv.org/abs/2602.02788">arXiv</a></td>
+<td>Poster</td>
+<td>10</td>
+<td>Learned finite-element (Whitney form) operators that generalize to unseen geometries. Every neonatal head is a new geometry.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66401">EqGINO: Equivariant Geometry-Informed Fourier Neural Operators for 3D PDEs</a> · <a href="https://arxiv.org/abs/2606.03260">arXiv</a></td>
+<td>Poster</td>
+<td>3</td>
+<td>Geometry-informed Fourier neural operator with 3D rotation equivariance for 3D PDEs.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64317">Do Neural Operators Forget Geometry? The Forgetting Hypothesis in Deep Operator Learning</a> · <a href="https://arxiv.org/abs/2605.05862">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Shows deep neural operators lose domain geometry with depth and adds a cheap geometry-memory injection to fix it.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63611">Generative Neural Operators through Diffusion Last Layer</a> · <a href="https://arxiv.org/abs/2602.04139">arXiv</a></td>
+<td>Poster</td>
+<td>3</td>
+<td>Diffusion last layer: a probabilistic output head that gives any neural operator calibrated uncertainty (Barati Farimani).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61754">Probabilistic Retrofitting of Learned Simulators</a> · <a href="https://arxiv.org/abs/2603.01949">arXiv</a></td>
+<td>Poster</td>
+<td>8</td>
+<td>Converts a trained deterministic simulator into a probabilistic one cheaply (Cranmer, Turner).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62018">Walrus: A Cross-domain Foundation Model for Continuum Dynamics</a> · <a href="https://arxiv.org/abs/2511.15684">arXiv</a></td>
+<td>Spotlight</td>
+<td>47</td>
+<td>Walrus: a cross-domain foundation model for continuum dynamics (Shirley Ho's group).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62510">ReViT: Rotational-equivariant Vision Transformers for Neural PDE Solvers</a></td>
+<td>Oral</td>
+<td>5</td>
+<td>Rotation-equivariant ViT for neural PDE solvers (Thuerey).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="brain-encoding-decoding-and-neural-data-models">Brain encoding, decoding, and neural-data models</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63537">Linguistic Properties and Model Scale in Brain Encoding: From Small to Compressed Language Models</a> · <a href="https://arxiv.org/abs/2602.07547">arXiv</a></td>
+<td>Spotlight</td>
+<td>1</td>
+<td>3B language models predict fMRI as well as 14B ones, 1B models fall off, and quantization or pruning barely hurts brain predictivity.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61772">Abstraction Induces the Brain Alignment of Language and Speech Models</a> · <a href="https://arxiv.org/abs/2602.04081">arXiv</a></td>
+<td>Poster</td>
+<td>6</td>
+<td>Explains why intermediate LLM and speech-model layers predict the brain best: abstraction.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64356">Multimodal Scaling Laws for Task &amp; Data-Optimized Models of Visual Cortex</a> · <a href="https://arxiv.org/abs/2611.36740">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>Scaling laws for model-to-brain alignment across 8 datasets (ephys, fMRI, EEG, MEG) and 600+ models (Schrimpf).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65699">Local Intrinsic Dimension of Representations Predicts Alignment and Generalization in AI Models and Human Brain</a> · <a href="https://arxiv.org/abs/2601.22722">arXiv</a></td>
+<td>Poster</td>
+<td>5</td>
+<td>One geometric quantity, local intrinsic dimension, predicts generalization, model-model and model-brain alignment.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65639">Fine-grained Analysis of Brain-LLM Alignment through Input Attribution</a> · <a href="https://arxiv.org/abs/2510.12355">arXiv</a></td>
+<td>Poster</td>
+<td>5</td>
+<td>Attribution methods applied to brain-LLM alignment to find which words drive it (Toneva).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62840">MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training</a> · <a href="https://arxiv.org/abs/2602.02494">arXiv</a></td>
+<td>Poster</td>
+<td>10</td>
+<td>MEG-XL: pretraining with 2.5 minutes of MEG context for data-efficient brain-to-text (Parker Jones).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66443">Mind-Omni: A Unified Multi-Task Framework for Brain-Vision-Language Modeling via Discrete Diffusion</a> · <a href="https://arxiv.org/abs/2605.29591">arXiv</a></td>
+<td>Spotlight</td>
+<td>3</td>
+<td>Mind-Omni: seven brain encoding and decoding tasks in one discrete-diffusion model.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64023">Omni-fMRI: A Universal Atlas-Free fMRI Foundation Model</a> · <a href="https://arxiv.org/abs/2601.23090">arXiv</a></td>
+<td>Poster</td>
+<td>21</td>
+<td>Omni-fMRI: atlas-free voxel-level fMRI foundation model pretrained on 49,497 sessions.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60932">EEG-FM-Bench: A Comprehensive Benchmark for the Systematic Evaluation and Diagnostic Analyses of EEG Foundation Models</a> · <a href="https://arxiv.org/abs/2508.17742">arXiv</a></td>
+<td>Poster</td>
+<td>39</td>
+<td>EEG-FM-Bench: standardized evaluation of EEG foundation models. fNIRS foundation models will need the same.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64443">PATCHCODE: Discrete Latent Predictive Learning for EEG Foundation Model</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>PATCHCODE: predicts discrete latent codes instead of raw EEG waveforms, a JEPA-style objective for noisy signals.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63975">CalM: A Self-Supervised Foundation Model for Population Dynamics in Calcium Imaging Data</a> · <a href="https://arxiv.org/abs/2604.04958">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>CalM: self-supervised foundation model for calcium-imaging population dynamics.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63319">Dynamic Compression Flows for Neuroscience Data</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Dynamic compression flows: low-dimensional latent dynamics for neural population data (Pearson).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64097">A Factorized Low-Rank RNN Framework for Uncovering Independent Neural Latent Dynamics and Connectivity</a> · <a href="https://arxiv.org/abs/2511.13899">arXiv</a></td>
+<td>Spotlight</td>
+<td>2</td>
+<td>FacRNN: low-rank RNNs with independent latent factors and interpretable connectivity.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65713">Identifying Connectivity Distributions from Neural Dynamics Using Flows</a> · <a href="https://arxiv.org/abs/2603.26506">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>Infers distributions over connectivity consistent with observed neural dynamics, since many fit equally well (Allen Institute).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66322">Learning Biophysical Models of Large-Scale Multineuronal Data To Enable Precise Neurostimulation</a> · <a href="https://arxiv.org/abs/2607.04063">arXiv</a></td>
+<td>Spotlight</td>
+<td>0</td>
+<td>Fits biophysical neuron models from multi-electrode arrays to plan precise stimulation.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65858">PhenoBrain: Phenotype-Conditioned Long-Range Communication for Multi-Modal Brain Network Analysis</a></td>
+<td>Oral</td>
+<td>n/a</td>
+<td>PhenoBrain: phenotype-conditioned multimodal brain-network analysis.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="representation-alignment">Representation alignment</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62417">Multi-Way Representation Alignment</a> · <a href="https://arxiv.org/abs/2602.06205">arXiv</a></td>
+<td>Poster</td>
+<td>9</td>
+<td>Generalized Procrustes alignment of three or more models into one shared space. The multi-model version of the Plato's Key rotation.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66699">Bridging Functional and Representational Similarity via Usable Information</a> · <a href="https://arxiv.org/abs/2601.21568">arXiv</a></td>
+<td>Poster</td>
+<td>4</td>
+<td>Links model-stitching performance to conditional mutual information and shows stitching is asymmetric.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63821">Time Series, Vision, and Language: Exploring the Limits of Alignment in Contrastive Representation Spaces</a> · <a href="https://arxiv.org/abs/2602.19367">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>Pretrained time-series, vision and language encoders start nearly orthogonal. DOT and fNIRS are time series, so expect to need explicit coupling.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="jepa-self-supervised-learning-world-models-ranked-separately">JEPA, self-supervised learning, world models (ranked separately)</h2>
+<p>Ranked on its own: the usefulness score favoured transfer to neural data, which undersells your separate JEPA track. Var-JEPA (#17 above) leads this group.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60765">Learning to Theorize the World from Observation</a></td>
+<td>Oral</td>
+<td>n/a</td>
+<td>Oral (Sungjin Ahn, KAIST). World models that build internal theories from raw observation rather than only predicting frames, framed by developmental cognitive science.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61949">Giving Sensors a Voice: Multimodal JEPA for Semantic Time-Series Embeddings</a> · <a href="https://arxiv.org/abs/2605.31580">arXiv</a></td>
+<td>Poster</td>
+<td>9</td>
+<td>CHARM: a JEPA for multichannel sensor time series that uses text descriptions of each channel and is invariant to channel order. The closest JEPA design to fNIRS montages.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61579">VJEPA: Variational Joint Embedding Predictive Architectures as Probabilistic World Models</a> · <a href="https://arxiv.org/abs/2601.14354">arXiv</a></td>
+<td>Poster</td>
+<td>23</td>
+<td>VJEPA: a probabilistic JEPA world model with predictive distributions for planning.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65573">Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations</a> · <a href="https://arxiv.org/abs/2602.01456">arXiv</a></td>
+<td>Poster</td>
+<td>16</td>
+<td>Rectified LpJEPA: JEPA with sparse, maximum-entropy representations (LeCun, Balestriero).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65056">Learning Latent Action World Models in the Wild</a> · <a href="https://arxiv.org/abs/2601.05230">arXiv</a></td>
+<td>Poster</td>
+<td>75</td>
+<td>Latent-action world models trained on in-the-wild video with no action labels (Garrido, Rabbat; FAIR and AMI Labs).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64851">Parallel Stochastic Gradient-Based Planning for World Models</a> · <a href="https://arxiv.org/abs/2602.00475">arXiv</a></td>
+<td>Poster</td>
+<td>17</td>
+<td>A parallel gradient-based planner that treats states as optimization variables inside a learned world model (Rabbat, Bar; AMI Labs).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63623">Causal-JEPA: Learning World Models through Object-Level Latent Masking</a> · <a href="https://arxiv.org/abs/2602.11389">arXiv</a></td>
+<td>Poster</td>
+<td>41</td>
+<td>Causal-JEPA: object-level latent masking for world models (Balestriero).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64904">Temporal Straightening for Latent Planning</a> · <a href="https://arxiv.org/abs/2603.12231">arXiv</a></td>
+<td>Poster</td>
+<td>66</td>
+<td>Temporal straightening: a curvature penalty from the perceptual-straightening hypothesis improves latent planning.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62200">From Kepler to Newton: Inductive Biases Guide Learned World Models in Transformers</a> · <a href="https://arxiv.org/abs/2602.06923">arXiv</a></td>
+<td>Poster</td>
+<td>9</td>
+<td>Which inductive biases (spatial smoothness and others) let a transformer learn a true Newtonian world model (Ziming Liu, Ganguli, Tolias).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62119">Flow Equivariant World Models: Structured Memory for Dynamic Environments</a> · <a href="https://arxiv.org/abs/2601.01075">arXiv</a></td>
+<td>Poster</td>
+<td>20</td>
+<td>World models whose memory respects smooth time-parameterized symmetries of self-motion and object flow (T. Anderson Keller).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61214">Understanding Self-Supervised Learning via Latent Distribution Matching</a> · <a href="https://arxiv.org/abs/2605.03517">arXiv</a></td>
+<td>Spotlight</td>
+<td>7</td>
+<td>Unifies ICA, contrastive and non-contrastive SSL as latent distribution matching (Zenke).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62927">Text-Conditional JEPA for Learning Semantically Rich Visual Representations</a> · <a href="https://arxiv.org/abs/2605.03245">arXiv</a></td>
+<td>Poster</td>
+<td>6</td>
+<td>TC-JEPA: image captions reduce prediction uncertainty at masked positions in I-JEPA (Apple).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64567">Semantic Tube Prediction: Beating LLM Data Efficiency with JEPA</a> · <a href="https://arxiv.org/abs/2602.22617">arXiv</a></td>
+<td>Poster</td>
+<td>11</td>
+<td>A JEPA-style regularizer for LLM training that matches baseline accuracy with 16x less data (LeCun, Balestriero).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63036">Interpreting Physics in Video World Models</a> · <a href="https://arxiv.org/abs/2602.07050">arXiv</a></td>
+<td>Poster</td>
+<td>39</td>
+<td>Mechanistic interpretability of physical variables (where and how they are encoded) inside large video encoders (Meta, Balestriero).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65193">DreamDojo: A Real-Time Robot World Model from Large-Scale Human Videos</a> · <a href="https://arxiv.org/abs/2602.06949">arXiv</a></td>
+<td>Spotlight</td>
+<td>214</td>
+<td>DreamDojo: a real-time robot world model learned from large-scale human video (NVIDIA).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65751">Structure Abstraction and Generalization in a Hippocampal-Entorhinal Inspired World Model</a> · <a href="https://arxiv.org/abs/2605.15733">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>A hippocampal-entorhinal inspired hierarchical world model that abstracts structure from continuous dynamics (Si Wu).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="rl-and-control-ranked-separately">RL and control (ranked separately)</h2>
+<p>Ranked on its own for the same reason. LASER (#19 above, oral) and Joint-Space Empowerment (#18, spotlight) lead this group.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63182">NeuronCtrl: Geometry-Aware Safe Closed-Loop Generative Control for Neuronal Microenvironment Dynamics</a></td>
+<td>Spotlight</td>
+<td>n/a</td>
+<td>Closed-loop generative control of neuronal reaction-diffusion dynamics on irregular 3D morphologies.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63198">Learning to Perceive the World Through Control: Empowerment-Based Representation Learning</a> · <a href="https://arxiv.org/abs/2605.30656">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>Learns representations that keep only control-relevant features via the empowerment objective (Eysenbach).</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62436">Stable Deep Reinforcement Learning via Isotropic Gaussian Representations</a> · <a href="https://arxiv.org/abs/2602.19373">arXiv</a></td>
+<td>Spotlight</td>
+<td>8</td>
+<td>Isotropic Gaussian embeddings provably stabilize deep RL under non-stationary targets (Castro). The same regularizer family as LeJEPA's SIGReg.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61071">Hierarchical Successor Representation for Robust Transfer</a> · <a href="https://arxiv.org/abs/2602.12753">arXiv</a></td>
+<td>Spotlight</td>
+<td>1</td>
+<td>Hierarchical successor representation that survives policy change (Lengyel). The SR is also a leading model of hippocampal coding.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63146">Distributional Inverse Reinforcement Learning</a> · <a href="https://arxiv.org/abs/2510.03013">arXiv</a></td>
+<td>Oral</td>
+<td>2</td>
+<td>Offline inverse RL that recovers a distribution over rewards and returns.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60898">Reverse Flow Matching: A Unified Framework for Online Reinforcement Learning with Diffusion and Flow Policies</a> · <a href="https://arxiv.org/abs/2601.08136">arXiv</a></td>
+<td>Spotlight</td>
+<td>16</td>
+<td>Reverse flow matching unifies training methods for diffusion and flow policies in online RL.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63664">Stabilizing the Q-Gradient Field for Policy Smoothness in Actor-Critic Methods</a></td>
+<td>Oral</td>
+<td>n/a</td>
+<td>Oral. Traces jittery continuous-control policies to the critic's Q-gradient field and smooths that instead of the policy output.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="neuroscience-inspired-theory">Neuroscience-inspired theory</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64138">AI Engram: In Search of Memory Traces in Artificial Intelligence</a> · <a href="https://arxiv.org/abs/2606.14997">arXiv</a></td>
+<td>Oral</td>
+<td>0</td>
+<td>Formalizes engram criteria (specificity, reactivation, sufficiency, necessity) to find memory traces in networks, posed as a constrained inverse problem.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63510">Hyperbolic neural population geometry benefits computation</a> · <a href="https://arxiv.org/abs/2606.10238">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>Theory for why hippocampal population activity has hyperbolic geometry and what it buys computationally.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61697">SAEs-BrainMap: Unveiling the Emergence of Specialized Concepts in Deep Models via Brain Alignment</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Uses ventral-stream fMRI to label sparse-autoencoder features in vision models.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="award-winners-worth-your-time-and-ones-you-already-have">Award winners worth your time, and ones you already have</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65132">High-accuracy sampling for diffusion models and log-concave distributions</a> · <a href="https://arxiv.org/abs/2602.01338">arXiv</a></td>
+<td>Outstanding Paper</td>
+<td>22</td>
+<td>Outstanding Paper. Diffusion sampling to accuracy ε in polylog(1/ε) score evaluations. Theory under every diffusion-prior sampler.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62241">A Random Matrix Perspective on the Consistency of Diffusion Models</a> · <a href="https://arxiv.org/abs/2602.02908">arXiv</a></td>
+<td>Honorable Mention</td>
+<td>8</td>
+<td>Honorable Mention (Pehlevan). Different diffusion models map the same noise to nearly the same image because they share the data's mean and covariance. Pairs with the weak-priors paper.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60766">The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes</a> · <a href="https://arxiv.org/abs/2602.15515">arXiv</a></td>
+<td>Honorable Mention</td>
+<td>18</td>
+<td>Honorable Mention. Already in your youtube-sums research notes.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66436">Rethinking the Design Space of Reinforcement Learning for Diffusion Models: On the Importance of Likelihood Estimation Beyond Loss Design</a> · <a href="https://arxiv.org/abs/2602.04663">arXiv</a></td>
+<td>Poster</td>
+<td>28</td>
+<td>Already in your youtube-sums research notes.</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66376">Discovering Symmetry Groups with Flow Matching</a> · <a href="https://arxiv.org/abs/2512.20043">arXiv</a></td>
+<td>Poster</td>
+<td>3</td>
+<td>LieFlow. Already in your youtube-sums research notes.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="trends-in-your-areas-icml-2024-to-2026">Trends in your areas, ICML 2024 to 2026</h2>
+<p>Keyword matches in titles and abstracts. NeurIPS columns and field-wide shares are on the trends page.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Theme</th>
+<th>ICML 2024</th>
+<th>ICML 2025</th>
+<th>ICML 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total accepted papers in listing</td>
+<td>2,634</td>
+<td>3,339</td>
+<td>6,628</td>
+</tr>
+<tr>
+<td>Brain-model alignment / encoding</td>
+<td>1</td>
+<td>6</td>
+<td>12</td>
+</tr>
+<tr>
+<td>EEG/MEG/fMRI foundation models</td>
+<td>0</td>
+<td>2</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Brain decoding to image/text/speech</td>
+<td>1</td>
+<td>2</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Diffusion/flow priors for inverse problems</td>
+<td>7</td>
+<td>13</td>
+<td>30</td>
+</tr>
+<tr>
+<td>Neural operators</td>
+<td>15</td>
+<td>12</td>
+<td>30</td>
+</tr>
+<tr>
+<td>JEPA</td>
+<td>0</td>
+<td>2</td>
+<td>11</td>
+</tr>
+<tr>
+<td>World models</td>
+<td>15</td>
+<td>32</td>
+<td>90</td>
+</tr>
+<tr>
+<td>Platonic / representation alignment</td>
+<td>1</td>
+<td>8</td>
+<td>37</td>
+</tr>
+<tr>
+<td>Spiking neural networks</td>
+<td>15</td>
+<td>18</td>
+<td>36</td>
+</tr>
+<tr>
+<td>RL with verifiable rewards</td>
+<td>0</td>
+<td>1</td>
+<td>87</td>
+</tr>
+<tr>
+<td>Sparse autoencoders</td>
+<td>0</td>
+<td>23</td>
+<td>48</td>
+</tr>
+<tr>
+<td>Simulation-based inference</td>
+<td>4</td>
+<td>3</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-this-list-was-built">How this list was built</h2>
+<ol>
+<li>Downloaded the official ICML 2026 listing and abstracts (<code>icml.cc/static/virtual/data/icml-2026-orals-posters.json</code>, <code>...-abstracts.json</code>).</li>
+<li>Keyword prefilter over titles and abstracts (neural data, inverse problems and imaging, neural operators, medical imaging, generative priors, self-supervised learning and world models, representation alignment, RL and control, interpretability, geometric deep learning, physiological time series), plus every oral and spotlight: 2,176 papers.</li>
+<li>An LLM judge scored each of those against your profile (DOT and neonatal imaging, photon transport, inverse problems, operator learning, DOT-fMRI, brain encoding, JEPA, RL). 919 scored at least "tangential"; a second pass gave each a category and a 0 to 5 usefulness score, and 199 scored 3 or higher.</li>
+<li>I read the abstracts of about 110 finalists and ranked them by hand: closeness to your DOT and fMRI work first, then evidence of quality (award, oral, spotlight, citations), then the lab's record.</li>
+</ol>
+<p>Limits: ranked from abstracts, not full papers. Citation counts five months after the conference mostly reflect how long the arXiv version has been out. A paper whose abstract uses unusual vocabulary can slip past the keyword filter.</p>
+<h2 id="appendix-every-paper-rated-useful-score-3-or-more-by-category">Appendix: every paper rated useful (score 3 or more), by category</h2>
+<h3 id="analyzes-encodes-decodes-or-models-measured-brain-or-neural-data-fmri-eeg-meg-fnirs-ecog-spikes-calcium-imaging-incl-neural-foundation-models-51">Analyzes, encodes, decodes, or models measured brain or neural data (fMRI, EEG, MEG, fNIRS, ECoG, spikes, calcium imaging), incl. neural foundation models (51)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65858">PhenoBrain: Phenotype-Conditioned Long-Range Communication for Multi-Modal Brain Network Analysis</a></td>
+<td>Oral</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63537">Linguistic Properties and Model Scale in Brain Encoding: From Small to Compressed Language Models</a></td>
+<td>Spotlight</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66443">Mind-Omni: A Unified Multi-Task Framework for Brain-Vision-Language Modeling via Discrete Diffusion</a></td>
+<td>Spotlight</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65072">Real-World Unsupervised Models Generalize to Predict Brain Responses to Out-of-Distribution Stimuli</a></td>
+<td>Spotlight</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64097">A Factorized Low-Rank RNN Framework for Uncovering Independent Neural Latent Dynamics and Connectivity</a></td>
+<td>Spotlight</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66322">Learning Biophysical Models of Large-Scale Multineuronal Data To Enable Precise Neurostimulation</a></td>
+<td>Spotlight</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61772">Abstraction Induces the Brain Alignment of Language and Speech Models</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63351">Alignment between Brains and AI: Evidence for Convergent Evolution across Modalities, Scales and Training Trajectories</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65031">BIT-LLM: Brain Instruction Tuned LLM with persistent Cross-Attention for fMRI-to-Text Decoding</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63614">Brain Networks Should Be Learned, Not Constructed</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61739">BrainJanus: A Unified Model for Understanding and Generation across Brain, Vision, and Language</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60932">EEG-FM-Bench: A Comprehensive Benchmark for the Systematic Evaluation and Diagnostic Analyses of EEG Foundation Models</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65676">EmBrace: A Collective Knowledge Fusion Framework Toward Unified EEG Foundation Models</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65639">Fine-grained Analysis of Brain-LLM Alignment through Input Attribution</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62212">Geometry-Guided Generative Representation for Functional Brain Graphs</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62262">Harnessing Spectrum Video for Subject-Level Few-Shot and Cross-Montage EEG Generalization</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62242">Image-to-Brain Signal Generation for Visual Prosthesis with CLIP Guided Multimodal Diffusion Models</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65334">KAST-BAR: Knowledge-Anchored Semantically-Dynamic Topology Brain Autoregressive Modeling for Universal Neural Interpretation</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65698">LERD: Latent Event-Relational Dynamics for Neurodegenerative Classification</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62840">MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64681">Mind the State: Towards Unified, Context-Aware EEG-to-fMRI Synthesis</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64356">Multimodal Scaling Laws for Task &amp; Data-Optimized Models of Visual Cortex</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62445">NeurIPS: Neuro-anatomical Inductive Priors for Sphere-based Brain Decoding</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61528">NeuroCLUS: A Foundation Model with Functional Clustering for Intracranial Neural Decoding</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64023">Omni-fMRI: A Universal Atlas-Free fMRI Foundation Model</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64443">PATCHCODE: Discrete Latent Predictive Learning for EEG Foundation Model</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65989">PCRNet: Phase-aware Complex Refinement Network for EEG-based Auditory Attention Decoding</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66072">RECTOR: Masked Region-Channel-Temporal Modeling for Affective and Cognitive Representation Learning</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60483">ROAMM: A Benchmark Dataset for Multimodal Human Attention Decoding and EEG-to-Text Modeling During Naturalistic Reading</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61249">Scaling Vision Transformers for Functional MRI with Flat Maps</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65741">See the Emotion: A Facial Emoji Proxy Modeling for EEG Emotion Recognition</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65430">ViEEG: Hierarchical Visual Neural Representation for EEG Brain Decoding</a></td>
+<td>Poster</td>
+<td>5</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64929">ADHD Disease Detection Based on Short- and Long-Term Brain Function Encoding and Memory Graph Network</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63975">CalM: A Self-Supervised Foundation Model for Population Dynamics in Calcium Imaging Data</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61497">Cross-Subject Modeling for Widefield Calcium Imaging via Atlas-Aligned Spatiotemporal Tokenization</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63319">Dynamic Compression Flows for Neuroscience Data</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63612">EEG-Based Multimodal Learning via Hyperbolic Mixture-of-Curvature Experts</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66439">Enhancing Cross-subject Emotion Recognition via Heterogeneous Distribution Augmentation and Collaborative Learning</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60780">EpiTwin: Spatiotemporal Graph Transformers for Epileptic sEEG Signal Reconstruction</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66349">How do Humans Process AI-generated Hallucination Contents: a Neuroimaging Study</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65713">Identifying Connectivity Distributions from Neural Dynamics Using Flows</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62169">Learning Multi-Scale Hypergraph for High-Order Brain Connectivity Analysis</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63823">Let EEG Models Learn EEG</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61777">On the Spectral Unreachability of Brain Graph Learning</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62841">Physiology as Language: Translating Respiration to EEG during Sleep</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/67046">Position: AI for Science Should Treat Measurement-to-Dataset Pipelines as Inference Components</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66413">Quantifying the Generalization Gap in Seizure Detection: A Large-Scale Empirical Benchmark via the SzCORE Challenge</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63128">SI-IGCL: Subject Invariance-aware Inverse Graph Contrastive Learning for Psychiatric Disorder Identification</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61997">Torus Graphs for Large Scale Neural Phase Analysis</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62835">Uncovering Latent Communication Patterns in Brain Networks via Adaptive Flow Routing</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66477">Multi-Integration of Labels Across Categories for Component Identification in Multi-trial Time Series</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="inverse-problems-and-physics-based-imaging-tomography-mrict-reconstruction-deblurring-compressed-sensing-computational-imaging-13">Inverse problems and physics-based imaging: tomography, MRI/CT reconstruction, deblurring, compressed sensing, computational imaging (13)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63286">Lottery Prior: Randomized Neural Compression for Zero-Shot Inverse Problems</a></td>
+<td>Oral</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63002">Bayesian model selection and misspecification testing in imaging inverse problems only from noisy and partial measurements</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64329">Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/68798">DuFal: Dual-Frequency-Aware Learning for High-Fidelity Extremely Sparse-view CBCT Reconstruction</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63103">Principled Confidence Estimation for Deep Computed Tomography</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62144">Reference-Free Meta-Learning for Generalized Implicit Neural Representation in Efficient MRI Reconstruction</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64452">Training-Free Adversarial Robustness in Computational MRI</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65119">An analytic theory of convolutional neural network inverse problems solvers</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64419">Bridging Local–Global Dissonance: Learning from Compressive Measurements for Hyperspectral Reconstruction</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65372">MMPD-Bench: Bridging Multimodal Fission with Multi-Polarimetric Modalities Decomposition</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66782">Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Spectral Super-Resolution for Snapshot Compressive Imaging</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63206">Trainable Nonexpansive Denoisers for Contractive Image Reconstruction</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66021">UOTIP: Unbalanced Optimal Transport Map for Unpaired Inverse Problems</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="diffusion-or-flow-models-used-as-priors-posterior-samplers-or-guided-by-measurements-or-rewards-41">Diffusion or flow models used as priors, posterior samplers, or guided by measurements or rewards (41)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62217">Training-Free Bayesian Filtering with Generative Emulators</a></td>
+<td>Oral</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62549">Weak Diffusion Priors Can Still Achieve Strong Inverse-Problem Performance</a></td>
+<td>Spotlight</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65312">Backward SDE–Based Diffusion for Physics-Constrained Generation</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64602">FlowPET: Physics-Informed Symplectic Flow Matching for Low-Count PET Reconstruction</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62159">Plug-and-Play Diffusion Meets ADMM: Dual-Variable Coupling for Robust Medical Image Reconstruction</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60827">AnyBand-Diff: A Unified Remote Sensing Image Generation and Band Repair Framework with Spectral Priors</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64896">Bayesian Rain Field Reconstruction using Commercial Microwave Links and Diffusion Model Priors</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61437">Bayesian Tensor Decomposition with Diffusion Model Prior</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64440">Calibrated Test-Time Guidance for Bayesian Inference</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66201">Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/68808">G2D2: Gradient-Guided Discrete Diffusion for Inverse Problem Solving</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66132">GenDA: Generative Data Assimilation on Complex Urban Areas via Classifier-Free Diffusion Guidance</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65440">Generative Inverse Design with Abstention via Diagonal Flow Matching</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60728">Geometry-Correct Diffusion Posterior Sampling with Denoiser-Pullback Curvature Guidance and Manifold-Aligned Damping</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63419">History-Bootstrapped Flow Matching for Inverse Boiling Reconstruction</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62479">How to Guide Your Flow: Few-Step Alignment via Flow Map Reward Guidance</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64230">Learning Normalized Energy Models for Linear Inverse Problems</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61189">LithoGRPO: Fast Inverse Lithography via GRPO Reinforced Flow Matching</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62001">LoPhyDA: Low-Rank Tensor and Physics Gradient Guided Diffusion for Atmospheric Data Assimilation</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65077">Local MAP Sampling for Diffusion Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64182">Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63341">Normalization-equivariant Diffusion Models: Learning Posterior Samplers From Noisy And Partial Measurements</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60722">PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific Super-Resolution</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61116">Particle-Guided Diffusion Models for Partial Differential Equations</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61004">Physics-Informed Diffusion Models in Spectral Space</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63167">Proximal-Based Generative Modeling for Bayesian Inverse Problems</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64631">Resolving Blind Inverse Problems under Dynamic Range Compression via  Structured Forward Operator Modeling</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65190">SURF: Separation via Unsupervised Remixing Flow</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64819">SURGE: Approximation and Training Free Particle Filter for Diffusion Surrogate</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61248">Saving Foundation Flow-Matching Priors for Inverse Problems</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66281">Solving Inverse Problems with Flow-based Models via Model Predictive Control</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60824">Stage-wise Distortion–Perception Traversal in Zero-shot Inverse Problems with Diffusion Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64586">Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62357">Supervised Guidance Training for Infinite-Dimensional Diffusion Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61295">Test-Time Anchoring for Discrete Diffusion Posterior Sampling</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66226">Training-Free Adaptation of Diffusion Models via Doob's $h$-Transform</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62767">Trajectory Stitching for Solving Inverse Problems with Flow-Based Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64566">Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63429">Variational Flow Maps: Make Some Noise for One-Step Conditional Generation</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64960">WIND: Weather Inverse Diffusion for Zero-Shot Atmospheric Modeling</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63673">Zeroth-Order Non-Log-Concave Sampling with Variance Reduction and Applications to Inverse Problems</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="neural-operators-pde-solving-physics-informed-networks-simulator-surrogates-27">Neural operators, PDE solving, physics-informed networks, simulator surrogates (27)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61526">CoEvol-NO: State and Coordinate Co-Evolution with an Error-Driven Predictor-Corrector Paradigm for Neural Operator Transformer</a></td>
+<td>Oral</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63822">Flowers: A Warp Drive for Neural PDE Solvers</a></td>
+<td>Spotlight</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66317">Iterative Refinement Neural Operators are Learned Fixed-Point Solvers: A Principled Approach to Spectral Bias Mitigation</a></td>
+<td>Spotlight</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60564">Di-BiLPS: Denoising induced Bidirectional Latent-PDE-Solver under Sparse Observations</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64317">Do Neural Operators Forget Geometry? The Forgetting Hypothesis in Deep Operator Learning</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66401">EqGINO: Equivariant Geometry-Informed Fourier Neural Operators for 3D PDEs</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63643">Fractional is Better: Learnable Derivative Orders in Neural Operator Learning</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63807">From Basis to Basis: Gaussian Particle Representation for Interpretable PDE Operators</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64720">Functional Attention: From Pairwise Affinities to Functional Correspondences</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60991">G-RANS: Generalizable Residual-Aware Neural Solvers for Sparse Systems</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63611">Generative Neural Operators through Diffusion Last Layer</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65554">Hyperbolic Neural Operator</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62418">Imposing Boundary Conditions on Neural Operators via Learned Function Extensions</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61066">Interpretability and Generalization Bounds for Learning Spatial Physics</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66236">Learning to Think in Physics: Breaking Shortcut Learning in Scientific Diffusion via Representation Alignment</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60667">Learning, Solving and Optimizing PDEs with TensorGalerkin: an efficient high-performance Galerkin assembly algorithm</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64982">MeshTok: Efficient Multi-Scale Tokenization for Scalable PDE Transformers</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60618">Neural-HSS: Hierarchical Semi-Separable Neural PDE Solver</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61760">Origo: Interpretable Multi-physics PDE Foundation Model through Neural Operator Splitting</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61167">Physics-Informed Distillation of Diffusion Models for PDE-Constrained Generation</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63648">Physics-informed Neural Operator Learning for Nonlinear Grad-Shafranov Equation</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61754">Probabilistic Retrofitting of Learned Simulators</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60746">Proximal Splitting Methods for Hybrid Differentiable Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64232">Simple yet Effective: Low-Rank Spatial Attention for Neural Operators</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63998">Structure-Preserving Learning Improves Geometry Generalization in Neural PDEs</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62469">Test-time Generalization for Physics through Neural Operator Splitting</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65459">Transolver-3: Scaling Up Transformer Solvers to Industrial-Scale Geometries</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="measuring-or-aligning-representations-across-models-modalities-or-subjects-11">Measuring or aligning representations across models, modalities, or subjects (11)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66699">Bridging Functional and Representational Similarity via Usable Information</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66039">Calibrated Multimodal Representation Learning with Missing Modalities</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60851">FiGuRO: Intrinsic Dimension Estimation for Multi-Modal Data</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61495">Geometry-Preserving Unsupervised Alignment for Heterogeneous Foundation Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65699">Local Intrinsic Dimension of Representations Predicts Alignment and Generalization in AI Models and Human Brain</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62417">Multi-Way Representation Alignment</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60968">Revisiting the Platonic Representation Hypothesis: An Aristotelian View</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65966">SOTAlign: Semi-Supervised Alignment of Unimodal Vision and Language Models via Optimal Transport</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65177">Scalable and Interpretable Representation Alignment with Ordinal Similarity</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63946">TextME: Bridging Unseen Modalities Through Text Descriptions</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63821">Time Series, Vision, and Language: Exploring the Limits of Alignment in Contrastive Representation Spaces</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="medical-or-biomedical-image-segmentation-registration-classification-or-foundation-models-19">Medical or biomedical image segmentation, registration, classification, or foundation models (19)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62982">Are We Overconfident in Models and Results for Semi-Supervised 3D Medical Image Segmentation?</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66127">Auditing Sybil: Explaining Deep Lung Cancer Risk Prediction Through Generative Interventional Attributions</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63572">Beyond Instance-Level Self-Supervision in 3D Multi-Modal Medical Imaging</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64620">Disease-Centric Vision-Language Pretraining with Hybrid Visual Encoding for 3D Computed Tomography</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63264">Dynamic Decision Learning: Test-Time Evolution for Abnormality Grounding in Rare Diseases</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60965">MedCRP-CL: Continual Medical Image Segmentation via Bayesian Nonparametric Semantic Modality Discovery</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62651">S2M-Net: Spectral-Spatial Mixing with Morphology-Aware Adaptive Loss for Medical Image Segmentation</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65644">SEMIR: Semantic Minor-Induced Representation Learning on Graphs for Visual Segmentation</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66734">Shift-Dependent Asymmetry: Orthogonal Inverse Low-Rank Adaptation for Federated Medical Segmentation</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66054">UniMedVL: Unifying Medical Multimodal Understanding and Generation through Observation-Knowledge-Analysis</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63964">$\texttt{PRISM}$:A 3D Probabilistic Neural Representation for Interpretable Shape Modeling</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62608">Foundation VAE for CT Reconstruction, Augmentation, and Generation</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62334">Geometrically Constrained Stenosis Editing in Coronary Angiography via Entropic Optimal Transport</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65736">LLM-Guided Diagnostic Evidence Alignment for Medical Vision–Language Pretraining under Limited Pairing</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63100">MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65096">Scalable Medical Multimodal Fusion via Symmetric Consistency Modeling</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60610">Spatially-Adaptive Gradient Re-parameterization for 3D Large Kernel Optimization</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63759">SynerMedGen: Synergizing Medical Multimodal Understanding with Generation via Task Alignment</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63144">Transitive Representation Learning Enhances Histopathology Annotation</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="time-series-and-physiological-signal-modeling-16">Time series and physiological signal modeling (16)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64513">RED-HDP-HMM: Observation-Dependent Durations for Bayesian Nonparametric Sequential Models</a></td>
+<td>Spotlight</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65807">SleepLM: Natural-Language Intelligence for Human Sleep</a></td>
+<td>Spotlight</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62514">A Conflict-aware Evidential Framework for Reliable Sleep Stage Classification</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61286">OSF: On Pre-training and Scaling of Sleep Foundation Models</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62696">SleepMaMi: A Universal Sleep Foundation Model for Integrating Macro- and Micro-structures</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64846">A robust PPG foundation model using multimodal physiological supervision</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66155">BioFormer: Rethinking Cross-Subject Generalization via Spectral Structural Alignment in Biomedical Time-Series</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61898">Learning Fingerprints for Medical Time Series with Redundancy-Constrained Information Maximization</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62438">Mantis: Lightweight Foundation Model for Time Series Classification</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61414">MedMamba: Multi-View State Space Models with Adaptive Graph Learning for Medical Time Series Classification</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62493">NeurOCNN: A Neural-Operator-Based Model for Physiological Time Series</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65261">OpenTSLM: Time-Series Language Models for Reasoning over Multivariate Medical Text- and Time-Series Data</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64405">Physiology-Aware Masked Cross-Modal Reconstruction for Biosignal Representation Learning</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62258">SGERA: Stein-Guided ECG-Report Alignment for ECG Representation Learning</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64268">SIGMA-PPG: Statistical-prior Informed  Generative Masking Architecture for PPG Foundation Model</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62877">Self-Supervised Dynamical System Representations for Physiological Time-Series</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="uncertainty-quantification-bayesian-or-simulation-based-inference-causal-discovery-8">Uncertainty quantification, Bayesian or simulation-based inference, causal discovery (8)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65943">A Bayesian Approach to Quantify the Uncertainty of Human Ratings in a Single-Instance Multimodal Framework</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60623">Multi-View Causal Discovery without Non-Gaussianity: Identifiability and Algorithms</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62365">Scalable Simulation-Based Model Inference with Test-Time Complexity Control</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66689">DC-LA: Difference-of-Convex Langevin Algorithm</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/68813">Diffusion posterior sampling for simulation-based inference in tall data settings</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64370">Identifying dependent components from multi-domain linear mixtures</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63101">Proximal-IMH: Proximal Posterior Proposals for Independent Metropolis–Hastings with Approximate Operators</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63377">Scalable Bayesian Inference for Nonlinear Conservation Laws</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="self-supervised-representation-learning-jepa-masked-modeling-world-models-3">Self-supervised representation learning, JEPA, masked modeling, world models (3)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61949">Giving Sensors a Voice: Multimodal JEPA for Semantic Time-Series Embeddings</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/66606">Maximum-Likelihood Learning of Latent Dynamics Without Reconstruction</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61491">ORBIT: A Prognostic World Model for Ocular Reasoning Based on Imagined Trajectories</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="mechanistic-interpretability-probing-sparse-autoencoders-steering-4">Mechanistic interpretability, probing, sparse autoencoders, steering (4)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65637">Time series saliency maps: Explaining models across multiple domains</a></td>
+<td>Spotlight</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/60889">Med-SegLens: Latent-Level Model Diffing for Interpretable Medical Image Segmentation</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61697">SAEs-BrainMap: Unveiling the Emergence of Specialized Concepts in Deep Models via Brain Alignment</a></td>
+<td>Poster</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63036">Interpreting Physics in Video World Models</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="compares-ai-with-the-brain-biologically-plausible-learning-spiking-networks-cognitive-or-memory-models-1">Compares AI with the brain, biologically plausible learning, spiking networks, cognitive or memory models (1)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61303">Emergent Visual Representations through Unsupervised Spiking Networks with Synaptic Pruning</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="reinforcement-learning-control-planning-2">Reinforcement learning, control, planning (2)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/62307">LASER: Learning Active Sensing for Continuum Field Reconstruction</a></td>
+<td>Oral</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/63182">NeuronCtrl: Geometry-Aware Safe Closed-Loop Generative Control for Neuronal Microenvironment Dynamics</a></td>
+<td>Spotlight</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="diffusion-or-flow-model-training-sampling-or-theory-in-general-not-tied-to-measurements-2">Diffusion or flow model training, sampling, or theory in general (not tied to measurements) (2)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/61657">Contrastive Diffusion Alignment: Learning Structured Latents for Controllable Generation</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/65871">Marrying Generative Model of Healthcare Events with Digital Twin of Social Determinants of Health for Disease Reasoning</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="none-of-the-above-1">None of the above (1)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://icml.cc/virtual/2026/poster/64308">How High is ‘High’? Rethinking the Roles of Dimensionality in Topological Data Analysis and Manifold Learning</a></td>
+<td>Poster</td>
+<td>3</td>
+</tr>
+</tbody>
+</table></div>
+<footer>Built 2026-12-06 from the official ICML and NeurIPS listings. Rankings are one reader's judgment from abstracts; check the paper before you cite it.</footer>
+</main>
+
+</body>
+</html>

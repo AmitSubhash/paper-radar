@@ -1,0 +1,2432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeurIPS 2026 picks · Paper Radar</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><nav><span class="brand">Paper Radar</span><a href="index.html">Home</a><a href="explorer.html">Explorer</a><a href="icml-2026.html">ICML 2026 picks</a><a href="neurips-2026.html" class="active">NeurIPS 2026 picks</a><a href="trends.html">Trends 2024 to 2026</a></nav></header>
+<main>
+<h1 id="neurips-2026-papers-for-amit">NeurIPS 2026 papers for Amit</h1>
+<p>Compiled 2026-12-06 from the official NeurIPS 2026 listing: 9,108 unique accepted papers (7,892 main track, 970 Evaluations &amp; Datasets track, 137 position papers, 87 journal-track and 22 other). 133 orals and 334 spotlights. Citation counts are from Semantic Scholar on 2026-12-06. The conference opens today in Sydney; awards were not announced as of the latest preview post I found (<a href="https://aiconnections.substack.com/p/neurips-2026-the-10-papers-worth">Nov 23</a>).</p>
+<p>One NeurIPS 2026 paper is about fNIRS (fNIRSAtlas, a benchmark in the datasets track) and none mention diffuse optical tomography. The only other near-infrared paper does sleep staging from NIR video.</p>
+<h2 id="top-20-ranked">Top 20, ranked</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Paper</th>
+<th>Who</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why it matters to you</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/139300">fNIRSAtlas: A Large-Scale Benchmark for Functional Near-Infrared Spectroscopy Classification</a> · <a href="https://arxiv.org/abs/2611.10082">arXiv</a></td>
+<td>Tuukka Ruotsalo (University of Copenhagen, Denmark and LUT University, Finland)</td>
+<td>Poster, E&amp;D track</td>
+<td>0</td>
+<td>The only fNIRS paper at either venue this year: 23 tasks from 19 public datasets with a raw-to-evaluation pipeline. Your modality now has an ML benchmark, and deep models trained on small data held up poorly on it.</td>
+</tr>
+<tr>
+<td>2</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/149376">Neural Field Thermal Tomography: A Differentiable Physics Framework for Non-Destructive Evaluation</a> · <a href="https://arxiv.org/abs/2603.11045">arXiv</a></td>
+<td>Christine Allen-Blanchette (Princeton University)</td>
+<td>Poster</td>
+<td>2</td>
+<td>Hard-constrained neural field plus a differentiable implicit heat solver with adjoint gradients for 3D inverse heat conduction. The heat equation is the same parabolic diffusion operator as the diffusion approximation in DOT, so the recipe ports almost line for line.</td>
+</tr>
+<tr>
+<td>3</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/149570">When to Align, When to Predict: A Phase Diagram for Multimodal Learning</a> · <a href="https://arxiv.org/abs/2606.11190">arXiv</a></td>
+<td>Randall Balestriero (Brown University Meta FAIR)</td>
+<td>Poster</td>
+<td>2</td>
+<td>Phase diagram for when cross-modal alignment (CLIP-style) or cross-modal prediction recovers shared signal under correlated nuisance (Balestriero). Answers the design question for DOT to fMRI before you train anything.</td>
+</tr>
+<tr>
+<td>4</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/139158">PosteriorBench: From Point Estimates to Posterior Matching in Evaluating Generative Inverse Solvers</a> · <a href="https://arxiv.org/abs/2609.20794">arXiv</a></td>
+<td>Animashree Anandkumar (Caltech)</td>
+<td>Poster, E&amp;D track</td>
+<td>3</td>
+<td>Benchmark that scores generative inverse solvers against reference posteriors from MCMC, including a light-transport task (Anandkumar). The evaluation protocol a diffusion-prior DOT paper would need.</td>
+</tr>
+<tr>
+<td>5</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/155412">BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation</a></td>
+<td>Quanying Liu (Southern University of Science and Technology)</td>
+<td>Oral</td>
+<td>n/a</td>
+<td>Oral. Diffusion model that generates future whole-brain 4D fMRI conditioned on structural MRI and recent connectivity, trained on 22 datasets.</td>
+</tr>
+<tr>
+<td>6</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/149536">GAIA: Geometry-Adaptive Operator Learning for Forward and Inverse Problems</a> · <a href="https://arxiv.org/abs/2607.01128">arXiv</a></td>
+<td>Ramani Duraiswami (University of Maryland)</td>
+<td>Poster</td>
+<td>2</td>
+<td>Operator learning where input and output live on different domains (boundary to interior), for forward and inverse problems. That is the DOT measurement geometry exactly.</td>
+</tr>
+<tr>
+<td>7</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/151594">WASP: Weakly Aligned Spatiotemporal Pairs for Fetal Brain MRI–Ultrasound Learning</a> · <a href="https://arxiv.org/abs/2610.04601">arXiv</a></td>
+<td>Matteo Lenge (Meyer Children's Hospital IRCCS)</td>
+<td>Poster</td>
+<td>0</td>
+<td>Fetal brain MRI to ultrasound alignment with no paired scans: entropic optimal transport over gestational age and imaging plane. A template for aligning neonatal DOT to MRI/fMRI without per-subject pairs.</td>
+</tr>
+<tr>
+<td>8</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/151712">Semantic-Cortical Components: A Multisubject Coupled Sparse Autoencoder for Interpretable Language Encoding in fMRI</a></td>
+<td>Alicia Zeng</td>
+<td>Oral</td>
+<td>n/a</td>
+<td>Oral. A sparse autoencoder trained jointly on LLM activations and six subjects' fMRI gives 50 named semantic-cortical components and keeps 82% of ridge encoding accuracy.</td>
+</tr>
+<tr>
+<td>9</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/148860">Platonic Representations in the Human Brain: Unsupervised Recovery of Universal Geometry</a> · <a href="https://arxiv.org/abs/2605.20496">arXiv</a></td>
+<td>Lluís Fuentemilla (Universitat de Barcelona)</td>
+<td>Poster</td>
+<td>3</td>
+<td>Subject-specific fMRI embeddings learned from brain data alone align across people by orthogonal rotation, no paired samples. Tests the Platonic idea on brains.</td>
+</tr>
+<tr>
+<td>10</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/154738">Boosting Brain-to-Image Decoding with TRIBE v2 Data Augmentation</a> · <a href="https://arxiv.org/abs/2606.06345">arXiv</a></td>
+<td>Jean-Remi King (CNRS)</td>
+<td>Poster</td>
+<td>3</td>
+<td>Synthetic fMRI from TRIBE v2 (King lab, Meta) augments small datasets: up to 68% better image retrieval on NSD and BOLD5000. A route around small neonatal datasets.</td>
+</tr>
+<tr>
+<td>11</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/152400">BASIL-DCM: Biophysical Amortized Scalable Inference for Latent Dynamic Causal Modeling</a></td>
+<td>Adeel Razi (Monash University)</td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Amortized dynamic causal modelling: effective connectivity plus hemodynamic parameters in one forward pass. Relevant because DOT measures the same hemodynamic response.</td>
+</tr>
+<tr>
+<td>12</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/152230">Prior as Geometry, Not Generator: Weak-Diffusion Test-Time Reconstruction for Dynamic MRI</a></td>
+<td>Zhuo-Xu Cui (Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, Chinese Academy of Sciences)</td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Pretrained diffusion prior used as geometry, not as a generator, for dynamic MRI. Pairs with ICML's Weak Diffusion Priors (#1 on the ICML list).</td>
+</tr>
+<tr>
+<td>13</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/154825">Learning What's Real: Disentangling Signals and Measurement Artifacts in Multi-Sensor Data, with Applications to Astrophysics</a> · <a href="https://arxiv.org/abs/2604.09787">arXiv</a></td>
+<td>Bill Freeman (MIT/Google)</td>
+<td>Poster</td>
+<td>2</td>
+<td>Separates the physical signal from instrument-specific artifacts using overlapping observations from two instruments (Bill Freeman). The same structure as one brain seen by DOT and by fMRI.</td>
+</tr>
+<tr>
+<td>14</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/148240">Christoffel-DPS: Optimal sensor placement in diffusion posterior sampling for arbitrary distributions</a> · <a href="https://arxiv.org/abs/2605.06861">arXiv</a></td>
+<td>Ben Adcock (Simon Fraser University)</td>
+<td>Poster</td>
+<td>1</td>
+<td>Distribution-free optimal sensor placement for diffusion posterior sampling. Maps onto choosing optode layouts for HD-DOT caps.</td>
+</tr>
+<tr>
+<td>15</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/153546">Fine-tuning speech models on slow fMRI improves prediction for fast ECoG</a> · <a href="https://arxiv.org/abs/2605.19224">arXiv</a></td>
+<td>Alexander Huth (The University of Texas at Austin)</td>
+<td>Poster</td>
+<td>0</td>
+<td>Fine-tuning speech models on slow fMRI improves prediction of fast ECoG (Huth). Evidence that hemodynamic signals can teach models useful for faster modalities.</td>
+</tr>
+<tr>
+<td>16</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/154840">Accuracy of Noise Ceiling Estimators for Brain Scores</a> · <a href="https://arxiv.org/abs/2611.32792">arXiv</a></td>
+<td>Johanni Brea (Swiss Federal Institute of Technology Lausanne)</td>
+<td>Poster</td>
+<td>0</td>
+<td>Closed-form analysis of four noise-ceiling estimators for brain scores and when each is reliable (EPFL). Needed before reporting any encoding-model ceiling.</td>
+</tr>
+<tr>
+<td>17</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/139125">Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity</a> · <a href="https://arxiv.org/abs/2611.38540">arXiv</a></td>
+<td>Konstantin Willeke (Stanford University)</td>
+<td>Oral, E&amp;D track</td>
+<td>0</td>
+<td>Oral, datasets track. Framework for evaluating how neural foundation models tokenize spiking data. The tokenization question carries over to channel-based DOT data.</td>
+</tr>
+<tr>
+<td>18</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/153204">Bias, Measurement Error, and Double-Dipping: When Can GNN Convolutions Help Brain Connectome Prediction?</a> · <a href="https://arxiv.org/abs/2611.10364">arXiv</a></td>
+<td>Claire Donnat (University of Chicago)</td>
+<td>Poster</td>
+<td>0</td>
+<td>Shows when GNNs on fMRI connectomes beat simple baselines, and how double-dipping inflates results. Check before building graph models on piglet resting-state connectivity.</td>
+</tr>
+<tr>
+<td>19</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/150076">LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels</a> · <a href="https://arxiv.org/abs/2603.19312">arXiv</a></td>
+<td>Randall Balestriero (Brown University Meta FAIR)</td>
+<td>Poster</td>
+<td>480</td>
+<td>LeWorldModel: first JEPA trained stably end to end from pixels with two loss terms, 15M parameters, one GPU (Balestriero, AMI Labs). The cleanest JEPA baseline to build on.</td>
+</tr>
+<tr>
+<td>20</td>
+<td><a href="https://neurips.cc/virtual/2026/poster/152015">FlatClip: Reusing Image Foundation Models for fMRI Representation Learning via Cortical Flatmaps</a> · <a href="https://arxiv.org/abs/2609.31204">arXiv</a></td>
+<td>Quanying Liu (Southern University of Science and Technology)</td>
+<td>Poster</td>
+<td>0</td>
+<td>Render cortical activity as flatmaps and read them with a frozen SigLIP2 encoder. NeurIPS counterpart to ICML's flat-map ViTs (#5 there).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="brain-encoding-decoding-and-neural-foundation-models">Brain encoding, decoding and neural foundation models</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149712">MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding</a> · <a href="https://arxiv.org/abs/2605.29850">arXiv</a></td>
+<td>Poster</td>
+<td>8</td>
+<td>Multimodal gating encoding model for whole-brain fMRI (Schrimpf, EPFL).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148160">RABBiT: Rapidly adaptive BOLD foundation model via brain-tuning for accurate zero-shot and few-shot prediction of speech-elicited responses in the brain</a> · <a href="https://arxiv.org/abs/2607.05171">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>BOLD foundation model that adapts to new subjects and stimuli zero- and few-shot (Toneva).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149255">MindAlign: Bridging EEG, Vision, and Language for Zero-Shot Visual Decoding</a> · <a href="https://arxiv.org/abs/2605.24523">arXiv</a></td>
+<td>Oral</td>
+<td>3</td>
+<td>Oral. EEG aligned to vision and language for zero-shot visual decoding.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153166">BrainVista: Modeling Naturalistic Brain Dynamics as Multimodal Next-Token Prediction</a> · <a href="https://arxiv.org/abs/2602.04512">arXiv</a></td>
+<td>Poster</td>
+<td>6</td>
+<td>Naturalistic fMRI forecasting as multimodal next-token prediction.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155505">Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG</a> · <a href="https://arxiv.org/abs/2602.23410">arXiv</a></td>
+<td>Poster</td>
+<td>8</td>
+<td>One foundation model across fMRI, EEG and MEG. The natural place to ask whether DOT can join.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150770">What do EEG Foundation Models Capture from Human Brain Signals?</a> · <a href="https://arxiv.org/abs/2605.11410">arXiv</a></td>
+<td>Spotlight</td>
+<td>8</td>
+<td>Spotlight. Compares EEG foundation model internals with decades of hand-crafted EEG features.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154463">Neural‑Visual Decoding via Cognitive‑guided Adaptive Blurring and Information‑Constrained Alignment</a> · <a href="https://arxiv.org/abs/2605.16418">arXiv</a></td>
+<td>Spotlight</td>
+<td>0</td>
+<td>Spotlight. EEG visual decoding with cognition-guided blurring to match EEG's coarse information.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150728">FETTUCCINE: Fast and efficient brain-to-text decoding on mobile devices</a> · <a href="https://arxiv.org/abs/2611.18561">arXiv</a></td>
+<td>Spotlight</td>
+<td>0</td>
+<td>Spotlight. Brain-to-text decoding small enough for phones (Pandarinath).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153906">A Hierarchical Tokenization Framework for Voxel-Level fMRI Representation Learning</a> · <a href="https://arxiv.org/abs/2611.11081">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Hierarchical tokenization of voxel-level resting-state fMRI from voxel groups to networks (Adeli, Stanford).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149330">FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model</a> · <a href="https://arxiv.org/abs/2609.34354">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Flow-aligned spatiotemporal surrogate model of resting-state fMRI (Hongtu Zhu).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153623">Flow Matching with In-Context Priors for Out-of-Distribution Brain Dynamics</a> · <a href="https://arxiv.org/abs/2606.11833">arXiv</a></td>
+<td>Poster</td>
+<td>2</td>
+<td>Flow matching with in-context priors for generating out-of-distribution brain dynamics.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154557">CORTEG: Foundation Models Enable Cross-Modality Representation Transfer from Scalp to Intracranial Brain Recordings</a> · <a href="https://arxiv.org/abs/2605.10337">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>Scalp-EEG foundation models transfer to intracranial ECoG. A cross-modality transfer result.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151242">What Do SAE Features Encode? Evidence from Human Neural Activity</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Tests whether LLM SAE features are meaningful by checking them against human neural activity.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139123">Cephalonauts One: A deep fMRI dataset for decoding naturalistic speech in the human brain</a> · <a href="https://arxiv.org/abs/2610.03558">arXiv</a></td>
+<td>Poster, E&amp;D track</td>
+<td>1</td>
+<td>30 hours of deep 3T fMRI per subject listening to podcasts. A new open dataset.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/140083">Multimodal Foundation Agents Should Use Brain Data as Privileged Supervision</a></td>
+<td>Poster, Position track</td>
+<td>n/a</td>
+<td>Position paper: train multimodal agents with brain recordings as privileged supervision.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="inverse-problems-and-diffusion-priors">Inverse problems and diffusion priors</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155154">Exact Posterior Score Estimation for Solving Linear Inverse Problems</a> · <a href="https://arxiv.org/abs/2606.17048">arXiv</a></td>
+<td>Poster</td>
+<td>6</td>
+<td>Exact posterior score for linear inverse problems with diffusion priors, no approximate guidance (Teh).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155015">ReGuidance: Diffusion Steering with Strong Latent Initializations Solves Hard Inverse Problems</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Diffusion steering from strong latent initializations solves hard inverse problems where guidance fails (Sitan Chen).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148851">Align $\&amp;$ Invert: Solving Inverse Problems with Diffusion and Flow-based Models via Representation Alignment</a> · <a href="https://arxiv.org/abs/2511.16870">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Uses representation alignment with self-supervised encoders as the inverse-problem regularizer.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152144">Composing Diffusion Priors with Explicit Physical Context via Generative Gibbs Sampling</a> · <a href="https://arxiv.org/abs/2605.10642">arXiv</a></td>
+<td>Poster</td>
+<td>3</td>
+<td>Composes a pretrained diffusion prior with explicit physical context through Gibbs sampling, training free.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150551">QUTCC: Quantile Uncertainty Training and Conformal Calibration for Imaging Inverse Problems</a> · <a href="https://arxiv.org/abs/2507.14760">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Quantile training plus conformal calibration for pixelwise uncertainty in imaging inverse problems.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153894">Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors</a> · <a href="https://arxiv.org/abs/2610.38319">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Extremely sparse-view CT from a handful of projections with pose-aware diffusion priors.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155117">GauGal: Gaussian-Galerkin Electromagnetic Inverse Scattering Imaging</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Gaussian-Galerkin method for nonlinear electromagnetic inverse scattering. Close cousin of DOT.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139797">ALETHEIA: A Multi-Frequency Eddy Current Pulsed Thermography Dataset for Neural Operator Learning in Nondestructive Testing</a> · <a href="https://arxiv.org/abs/2611.11252">arXiv</a></td>
+<td>Poster, E&amp;D track</td>
+<td>0</td>
+<td>3D dataset for neural operators on pulsed thermography inverse problems. A diffusion-type PDE benchmark.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="neural-operators-and-physics-simulation">Neural operators and physics simulation</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151950">Coarse-to-Fine 3D MRI Reconstruction via Resolution-Agnostic Neural Operators</a> · <a href="https://arxiv.org/abs/2611.14979">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Resolution-agnostic neural operators for full 3D MRI reconstruction (Anandkumar).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154120">Born-Preconditioned Learning for Iterative Neural PDE Solvers</a> · <a href="https://arxiv.org/abs/2603.18527">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>Learned preconditioned Born series for wave PDEs. The Born approximation is standard in DOT linearization.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151488">MC^2: Monte Carlo Correction for Fast Elliptic PDE Solving</a> · <a href="https://arxiv.org/abs/2605.09288">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Monte Carlo correction layered on a learned elliptic PDE solver. Relevant to pairing MCX-style Monte Carlo with fast surrogates.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151113">Neural Harmonic Measure Operator</a> · <a href="https://arxiv.org/abs/2609.35752">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>Neural operator for the harmonic measure of a domain; solves elliptic problems on variable shapes.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148644">Breakeven complexity: A new perspective on neural partial differential equation solvers</a> · <a href="https://arxiv.org/abs/2605.15399">arXiv</a></td>
+<td>Oral</td>
+<td>1</td>
+<td>Oral. Counts the data, training and inference cost a neural PDE solver must recoup before it beats a numerical solver. Do this sum for an MCX surrogate.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153595">Inverse Modeling of Neural Recordings via Differentiable Biophysical Simulation</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Inverse modelling of neural recordings through a differentiable biophysical simulator.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="representation-alignment">Representation alignment</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150840">Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds</a> · <a href="https://arxiv.org/abs/2603.28764">arXiv</a></td>
+<td>Oral</td>
+<td>6</td>
+<td>Oral. Similarity metrics that compare the intrinsic geometry of representations on manifolds, beyond CKA and RSA.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152623">Displacement Geometry Captures Platonic Shared Reality Across Models and Modalities</a> · <a href="https://arxiv.org/abs/2609.24209">arXiv</a></td>
+<td>Poster</td>
+<td>1</td>
+<td>Measures model convergence through displacement vectors between samples; a tighter test of the Platonic hypothesis.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149098">Binding Multiple Modalities via Multimodal Wasserstein Barycenter</a> · <a href="https://arxiv.org/abs/2609.33800">arXiv</a></td>
+<td>Oral</td>
+<td>5</td>
+<td>Oral. Binds more than two modalities through a Wasserstein barycenter instead of a text anchor.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="jepa-and-world-models-ranked-separately">JEPA and world models (ranked separately)</h2>
+<p>Ranked on its own, because the usefulness score favours transfer to neural data. LeWorldModel (#19 above) leads this group.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151709">Learn from your own latents and not from tokens: A sample-complexity theory</a> · <a href="https://arxiv.org/abs/2605.27734">arXiv</a></td>
+<td>Poster</td>
+<td>4</td>
+<td>Sample-complexity theory for learning from your own latents, JEPA style, versus tokens (Wyart).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155423">On JEPA Isotropy</a></td>
+<td>Poster</td>
+<td>n/a</td>
+<td>Reduced-rank regression analysis of linear JEPA and when isotropy is optimal.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149353">Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning</a> · <a href="https://arxiv.org/abs/2606.07770">arXiv</a></td>
+<td>Poster</td>
+<td>4</td>
+<td>Shows JEPA confuses slowly varying noise with dynamics, and how contrast fixes it (Nemenman). Slow drift is a known problem in optical signals.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153770">Sensorimotor World Models: Perception for Action via Inverse Dynamics</a> · <a href="https://arxiv.org/abs/2606.20104">arXiv</a></td>
+<td>Poster</td>
+<td>25</td>
+<td>Sensorimotor world models that learn latent states through inverse dynamics (Schölkopf).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139014">Reconstruction or Semantics? What Makes a Latent Space Useful for Robotic World Models</a> · <a href="https://arxiv.org/abs/2605.06388">arXiv</a></td>
+<td>Poster, E&amp;D track</td>
+<td>35</td>
+<td>Reconstruction versus semantic latents for robot world models (Chandar, Mila).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154464">Language-Conditioned World Modeling for Visual Navigation</a> · <a href="https://arxiv.org/abs/2603.26741">arXiv</a></td>
+<td>Oral</td>
+<td>22</td>
+<td>Oral. Language-conditioned world model for visual navigation.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155178">Breaking feature collapse in self-supervised time series encoders</a> · <a href="https://arxiv.org/abs/2611.20981">arXiv</a></td>
+<td>Poster</td>
+<td>0</td>
+<td>Diagnoses feature collapse in masked self-supervised time-series encoders and fixes it (Rueckert).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="rl-exploration-empowerment-control-ranked-separately">RL: exploration, empowerment, control (ranked separately)</h2>
+<p>Ranked on its own for the same reason: orals first, then closeness to model-based control and intrinsic motivation.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149190">CIG: Exploration via Conditional Information Gain</a> · <a href="https://arxiv.org/abs/2605.20878">arXiv</a></td>
+<td>Oral</td>
+<td>1</td>
+<td>Oral. Exploration reward from conditional information gain that combines lifelong and episodic novelty.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152582">Emergence of Physical Intelligence via Controllable Information Production</a> · <a href="https://arxiv.org/abs/2601.22449">arXiv</a></td>
+<td>Oral</td>
+<td>2</td>
+<td>Oral. Intrinsic motivation from controllable information production, tied to optimal control.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153300">Unifying Goal-Conditioned RL and Unsupervised Skill Learning via Control-Maximization</a> · <a href="https://arxiv.org/abs/2605.06145">arXiv</a></td>
+<td>Oral</td>
+<td>0</td>
+<td>Oral. Unifies goal-conditioned RL and mutual-information skill learning through control maximization (Eric Schulz).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151481">Can In-Context Learning Support Intrinsic Curiosity?</a> · <a href="https://arxiv.org/abs/2606.19476">arXiv</a></td>
+<td>Oral</td>
+<td>1</td>
+<td>Oral. Whether in-context learning can supply learning-progress curiosity (Lajoie, Mila).</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149922">Fast-WAM: Do World Action Models Need Test-time Future Imagination?</a> · <a href="https://arxiv.org/abs/2603.16666">arXiv</a></td>
+<td>Spotlight</td>
+<td>660</td>
+<td>Spotlight. Asks whether world-action models need to imagine the future at test time.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153016">Flow Matching Reinforcement Learning via SDE Inference</a> · <a href="https://arxiv.org/abs/2611.40316">arXiv</a></td>
+<td>Spotlight</td>
+<td>0</td>
+<td>Spotlight. Flow-matching policies trained by RL through SDE inference.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="orals-outside-your-area-worth-knowing">Orals outside your area worth knowing</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Cites</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154240">Generative Modeling via Drifting</a> · <a href="https://arxiv.org/abs/2602.04770">arXiv</a></td>
+<td>Oral</td>
+<td>168</td>
+<td>Oral. Drifting Models: a new generative framework from Kaiming He's group, one-step generation.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/140002">The Dead Salmons of AI Interpretability</a> · <a href="https://arxiv.org/abs/2512.18792">arXiv</a></td>
+<td>Oral, Position track</td>
+<td>20</td>
+<td>Oral, position track. Uses the dead-salmon fMRI study to argue interpretability needs statistical controls.</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152289">Learning Reveals Invisible Structure in Low-Rank RNNs</a> · <a href="https://arxiv.org/abs/2605.04115">arXiv</a></td>
+<td>Oral</td>
+<td>2</td>
+<td>Oral. Theory of how learning reshapes low-rank RNNs (Omri Barak).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-this-list-was-built">How this list was built</h2>
+<ol>
+<li>Downloaded the official listing and abstracts (<code>neurips.cc/static/virtual/data/neurips-2026-orals-posters.json</code>, <code>...-abstracts.json</code>) and removed 34 duplicate titles.</li>
+<li>Same keyword prefilter as the ICML list, plus every oral and spotlight: 3,077 papers.</li>
+<li>One LLM judge pass gave each a category and a 0 to 5 usefulness score against your profile. 3,070 were scored (7 refused by the model's biosecurity filter). 336 scored 3 or higher.</li>
+<li>I read about 70 abstracts and ranked by hand: closeness to your DOT and fMRI work first, then oral or spotlight status and citations, then the lab's record.</li>
+</ol>
+<p>Limits: ranked from abstracts, not full papers. The judge rewards papers on brain data, so strong general-ML papers score low; the JEPA and RL sections correct for that by hand.</p>
+<h2 id="appendix-every-paper-rated-useful-score-3-or-more-by-category">Appendix: every paper rated useful (score 3 or more), by category</h2>
+<h3 id="brain-and-neural-data-105">Brain and neural data (105)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155412">BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation</a></td>
+<td>Oral</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149255">MindAlign: Bridging EEG, Vision, and Language for Zero-Shot Visual Decoding</a></td>
+<td>Oral</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151712">Semantic-Cortical Components: A Multisubject Coupled Sparse Autoencoder for Interpretable Language Encoding in fMRI</a></td>
+<td>Oral</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154463">Neural‑Visual Decoding via Cognitive‑guided Adaptive Blurring and Information‑Constrained Alignment</a></td>
+<td>Spotlight</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139358">A Confound-Controlled EEG Handwriting Dataset for Foundation Models</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153906">A Hierarchical Tokenization Framework for Voxel-Level fMRI Representation Learning</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139564">AVID: A 5T fMRI Dataset for Benchmarking Auditory-induced Visual Mental Imagery Decoding</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154840">Accuracy of Noise Ceiling Estimators for Brain Scores</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152519">Attention-based Routing for Interpretable Multimodal Brain Encoding</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152400">BASIL-DCM: Biophysical Amortized Scalable Inference for Latent Dynamic Causal Modeling</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155233">BRIDGE: Brain-Vision Representation Integration through Depth and Granularity Encoding</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148190">B[FM]$^2$: Brain Foundation Model via Flow Matching with SplitUNet</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153204">Bias, Measurement Error, and Double-Dipping: When Can GNN Convolutions Help Brain Connectome Prediction?</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154738">Boosting Brain-to-Image Decoding with TRIBE v2 Data Augmentation</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155505">Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155614">BrainCoT: A Multi-Task Zero-Shot Brain Signal Foundation Model with Neurometric-Anchored Chain-of-Thought Reasoning</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148573">BrainPro: Process-conditioned Pretraining with Topographic Retrieval for Large EEG Models</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153166">BrainVista: Modeling Naturalistic Brain Dynamics as Multimodal Next-Token Prediction</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155029">BrainWhisperer: Leveraging Whisper for Speech Decoding in Neuroprosthetics</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148625">CLEF: EEG Foundation Models for Learning Clinical Semantics</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154557">CORTEG: Foundation Models Enable Cross-Modality Representation Transfer from Scalp to Intracranial Brain Recordings</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139123">Cephalonauts One: A deep fMRI dataset for decoding naturalistic speech in the human brain</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152414">Cortically-Resolved Recurrent Architecture for fMRI</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149268">DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149170">Decide Before You Record: Heterogeneity-Guided Pre-Acquisition Stimulus Selection for Cross-Day Neuroprostheses</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152995">Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152276">EEG-X: Toward Device-Agnostic and Noise-Robust Foundation Models for EEG</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/138993">EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149330">FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153546">Fine-tuning speech models on slow fMRI improves prediction for fast ECoG</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152015">FlatClip: Reusing Image Foundation Models for fMRI Representation Learning via Cortical Flatmaps</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153623">Flow Matching with In-Context Priors for Out-of-Distribution Brain Dynamics</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148927">Improving Neural Decoding Performance for Language BCIs by Explicitly Modeling Context-Induced Noise</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139264">L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148511">LAtte: Hyperbolic Lorentz Attention for Joint-Subject EEG Classification</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154809">LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139616">LibriBrain100: one hundred hours of broad and deep MEG data for neural speech decoding at scale</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151203">MAGE: Towards Generalizable Multi-timescale EEG Representations</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149502">MENDR: Manifold-Embedded Neural Data Representations for Channel-Agnostic EEG Foundation Modeling</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149712">MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154012">Mind the Parameters: Lightweight and Efficient Brain Visual Decoding with Shared Tensor Cores</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149071">MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154514">MindVLM: Neural-Grounded Visual Captioning via Subject-Aware Semantic Evidence Selection</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148984">NEvo: Neural-Guided Evolutionary Video Synthesis for Dynamic Visual Selectivity</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155381">Neural Signals Generate Clinical Notes in the Wild</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153319">Neuro-KE: Knowledge-Guided Interfaces for Semantically Grounded EEG Foundation Models</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139374">NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149964">On Length Bias in EEG-to-Text Decoding</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148860">Platonic Representations in the Human Brain: Unsupervised Recovery of Universal Geometry</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153745">Prototypes of the Mind: A Unified Framework for Probing the Visual Brain</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148160">RABBiT: Rapidly adaptive BOLD foundation model via brain-tuning for accurate zero-shot and few-shot prediction of speech-elicited responses in the brain</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151783">Reason to Play: Behavioral and Brain Alignment Between Frontier LRMs and Human Game Learners</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153812">Rest-Tuning: Data-Efficient Adaptation of EEG Foundation Models to Individuals via Resting-State Signals</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152876">SENSE: Semantic Neural Speech Synthesis from Brain Dynamics via Spatial Graph Encoding</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155259">SPERA: Spherical Prior EEG Foundation Model with Geometry- and Frequency-Aware Latent Prediction</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151057">Sparse Multimodal Switching State-Space Models for Regime-Dependent Neural Connectivity under Partial Observations</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150310">Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154655">Vibe-Spike: An Energy-Preserving EEG Foundation Model Through the Landscape of Neural Coherence</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148747">Voxel as Token: A New Perspective for Zero-shot Cross-subject Vision Decoding</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151889">What Do EEG Representations Reveal? Multiview Neural Representations to Demystify the EEG-Visual Alignment</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139300">fNIRSAtlas: A Large-Scale Benchmark for Functional Near-Infrared Spectroscopy Classification</a></td>
+<td>Poster, E&amp;D track</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154781">A multi-scale information geometry reveals the structure of mutual information in neural populations</a></td>
+<td>Oral</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139125">Evaluating Neural Data Tokenizers: A Framework for Assessing Learned Representations of Spiking Activity</a></td>
+<td>Oral, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153824">Unlocking Volition: Proactive Intention Decoding via Interpretable Graph Learning of Multi-Region ECoG</a></td>
+<td>Oral</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150728">FETTUCCINE: Fast and efficient brain-to-text decoding on mobile devices</a></td>
+<td>Spotlight</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151970">BACE: Behavior-Adaptive Connectivity Estimation from Multi-Region Neural Recordings</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153903">Brain Economy-Aligned Graph Transformer</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148803">Brain2voice 2.0: High-performance voice synthesis brain-computer interface</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153800">Connectoformer: Predicting Synaptic Connectivity from Neuron Morphology</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139242">ConnectomeBench2: A Unified Benchmark for Automated Connectomic Proofreading</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154080">DBPS: Doob-Bridge Posterior Sampler with Balanced Endpoint-Population Control for Unpaired Neurodegenerative Pathology Transport</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152282">Decomposing the modulation of interactions between neuronal populations</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154135">Do Speech BCIs Need Larger Models? Rethinking Neural Decoding beyond Scaling</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139164">EEG Benchmarking Needs a Task Specification Layer: NeuroDoc for Rulebook-Guided, Executable Benchmark Construction</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151470">Efficient Brain-to-Speech Decoding with Fixed-Delay Spiking Neural Networks</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149445">Few-Shot Cross-Day Neural Decoding of Attempted Handwriting</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150445">HarmonICA: Quasi-Time-Invariant ICA for Motor Unit Decomposition during Dynamic Contractions</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151974">Identifying Latent Neural Dynamics with Recognition-Parametrised Gaussian Process Dynamical Systems</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153994">Inferring Computational Structure from Neural Recordings with Gain-Modulated Linear Dynamical Systems</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149640">Inferring how internal brain state shapes neural responses with state-dependent diffusion models</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151673">Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153595">Inverse Modeling of Neural Recordings via Differentiable Biophysical Simulation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150561">LFPformer: Geometry-Aware Self-Supervised Electrophysiology Representation Learning</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151607">Learning Interpretable Switching Dynamics in Shared Neural-Behavioral Latent Space</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154038">Leveraging unlabelled data for generalizable neural population decoding</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152384">MAGNET: Manifold-Aware Graph Diffusion Network for Connectome Generation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155170">Multi-Level Alignment Framework for Long-Term Olfactory Neural Decoding</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155597">Neural-Behavioral Representation of Natural Whole-body Movement in Monkeys</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151844">Neural-DISCO: Source-Conditioned Counterfactual Editing of Neural Population Activity</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155903">NeuralFieldManifold: Uncovering the Manifold Geometry of Local Field Potentials</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154599">NeuroHorizon: Long-Horizon Forecasting of Neural Population Activity with Hierarchical Memory</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149129">NeuroNTP - A Generalizable Multimodal Foundation Model for Epilepsy</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149661">NeuroRVQ: Multi-Scale Biosignal Tokenization for Generative Foundation Models</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155788">Neuronal Identity as an Organizational Basis for Analyzing Neural Population Dynamics</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152708">Non-Serial Inter-Area Synergy in the Macaque Ventral Stream</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151000">Online Bayesian Recalibration of Brain–Computer Interfaces with Language Model Potentials</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155965">Orthogonal Sparse Subgraph Alignment for Structure-Function Coupling in Brain Networks</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150685">Predicting Only from Selected Evidence: A Tempered Product-of-Experts Bottleneck for Auditable EEG Diagnosis</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151732">Predictive Representation Learning for Partially Observed Neural Dynamics</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148760">Preferential dynamic modeling with forward-backward smoothing</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148532">Prior Text-Informed Gate Attention Framework for Multimodal Psychiatric Disorder Diagnosis</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153888">Scaling Neural Motor Decoding via Decoupled Behavioral Pretraining</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149980">Semantic-Level Invariant Representation Learning for Cross-Hospital Clinical EEG Modeling</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153966">SpikeSSL: A Universal Spike Inference Framework with Dynamics-Informed State-Space Layers</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150313">CASL-VAE: Learning Structured Latent Variables from Unpaired Data for Semi-supervised Clustering and Paired Sample Generation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="neuro-inspired-theory-6">Neuro-inspired theory (6)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155926">Cognitive constraints and thalamocortical architecture explain systematic biases and neural signatures in human hierarchical decision-making</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153429">Information-plane dynamics during learning across artificial and biological neural systems</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/140083">Multimodal Foundation Agents Should Use Brain Data as Privileged Supervision</a></td>
+<td>Poster, Position track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139189">Visual Robustness and Neural Alignment in a Shared Foraging Task: The Mouse vs. AI Benchmark</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153194">Neural population tuning statistics as priors for multitask generalization</a></td>
+<td>Oral</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149717">Discovering Mechanistic Models of Neural Activity: System Identification in an in Silico Zebrafish</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="inverse-problems-and-imaging-22">Inverse problems and imaging (22)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155228">3D Fresnel Volumizing for Efficient Implicit Velocity Field Reconstruction</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151448">A Principled Self-Referenced Early Stopping Approach for Deep Image Prior</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151950">Coarse-to-Fine 3D MRI Reconstruction via Resolution-Agnostic Neural Operators</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155117">GauGal: Gaussian-Galerkin Electromagnetic Inverse Scattering Imaging</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139818">MosaicMRI: A Diverse Dataset and Benchmark for Raw Musculoskeletal MRI</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149376">Neural Field Thermal Tomography: A Differentiable Physics Framework for Non-Destructive Evaluation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150886">i-DEQ: A stable inertial Deep Equilibrium model for image restoration</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156031">Polar Transformers: $SO(2)^K$-Equivariant Angular Attention for Cryo-EM Image-Set Processing</a></td>
+<td>Oral</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151084">Reconstructing the Vocal Tract with Differentiable Acoustic Simulation</a></td>
+<td>Spotlight</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139587">AET-Bench: Pixel-Accurate Atomic Tomography Is Not Atom-Accurate</a></td>
+<td>Poster, E&amp;D track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149778">Active Learning for Conditional Generative Compressed Sensing</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148306">CHASM: Cross-frequency Harmonized Axis-Separable Mixing for Spectral Token Operators</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149543">CryoGeo: Latent Pose Equivariance for Amortized Ab Initio Cryo-EM Reconstruction</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150173">Learning inexact alternating minimization for convex problems with quadratic coupling</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154416">Manifold Prior Guided Deep Unfolding for Hyperspectral Image Reconstruction</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150852">Moray: Spectrally Parameterized Neural Inverse Reconstruction</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148723">Oracle Supervision Transfers for Hyperparameter Prediction in Model-Based Image Denoising</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148379">PIU-CR: Physics-Informed Deep Unfolding Network with SAR-Optical Image Fusion for Cloud Removal</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154253">SP$^3$: Spherical Priors for Plug-and-Play Restoration</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152892">Sliced Wasserstein Meets Quantum Optics:  Provable Wavefunction Tomography with Scarce Noisy Measurements</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152549">Sparse blind deconvolution via thresholded Wirtinger flow</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152911">VVTRec: Radio Interferometric Reconstruction through Visual and Textual Modality Enrichment</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="diffusion-priors-and-guidance-58">Diffusion priors and guidance (58)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153894">Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149636">Learning Motion-Appearance Coupling Priors for Solving Video Inverse Problems</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148957">MiCo: Microstructure-Consistent Flow Matching for Diffusion MRI Angular Super-Resolution</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149159">Multi-Bridge Denoising Diffusion Probabilistic Models</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139158">PosteriorBench: From Point Estimates to Posterior Matching in Evaluating Generative Inverse Solvers</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152230">Prior as Geometry, Not Generator: Weak-Diffusion Test-Time Reconstruction for Dynamic MRI</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151472">Accelerating Video Inverse Problem Solvers with Autoregressive Diffusion Models</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148227">Acoustic Inverse Rendering for Room Reconstruction</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148851">Align $\&amp;$ Invert: Solving Inverse Problems with Diffusion and Flow-based Models via Representation Alignment</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152907">Amortized Guidance for Image Inpainting with Pretrained Diffusion Models</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148817">Analyzing and Guiding Zero-Shot Posterior Sampling in Diffusion Models</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155032">Anchored Inertial Proposals with Objective Verification for Diffusion-Prior Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151995">Beyond MMSE: Enhancing PnP Restoration with ProxiMAP</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153799">Beyond Single-Shot Conditioning: Test-Time Condition Refinement for Diffusion-Based Image Restoration</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151085">BridgeTwist: Twisting Schrödinger Bridges for Training-Free Conditional Sampling</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148329">BuresTomFlow: Bures-Geometric Flow Matching for Posterior Quantum Tomography</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148240">Christoffel-DPS: Optimal sensor placement in diffusion posterior sampling for arbitrary distributions</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155475">Closing the Loop: Co-Evolving EM for Irregular Time Series Generation in Lifted Representations</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152144">Composing Diffusion Priors with Explicit Physical Context via Generative Gibbs Sampling</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155789">Conditioning Gaussian Processes on Almost Anything</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154153">Consistency Regularised Gradient Flows for Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153836">Coupled Guidance for Flow Matching</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154362">Discrete-Diffusion Posterior Sampling with Langevin-Inspired Proposals</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149338">ESS-Flow: Training-free guidance as Bayesian inference in source space</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151539">Empirical Bayes Flow Matching for Continuous Cryo-EM Heterogeneity</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154978">Energy-Guided Transport for Projection-Free Physics-Informed Flow Matching</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155154">Exact Posterior Score Estimation for Solving Linear Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149594">FLINT: Coupling Proximal Initialization and Bounded Stochasticity for Flow-Matching Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148653">Flow Annealing Posterior Sampling for Function-Space Regression and Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154398">Flow Map Denoisers: Traversing the Distortion-Perception Plane for Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151841">FluxFlow: Conservative Flow-Matching for Astronomical Image Super-Resolution</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152070">GCD: GCM-consistent Diffusion for Zero-shot Downscaling across Heterogeneous GCMs</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154863">Hierarchical Variational Policies for Reward-Guided Diffusion</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151348">Improving Diffusion Posterior Samplers with Lagged Temporal Corrections for Image Restoration</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148360">Inference-Time Search Using Side Information for Diffusion-Based Image Reconstruction</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152028">Learning to Assimilate: Amortized Control for Autoregressive Diffusion</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153483">Metric Depth Estimation from Arbitrarily Degraded Low-Resolution Depth Prompts</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152830">Multilevel and Sequential Monte Carlo for Training-Free Diffusion Guidance</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150634">Noise-Level KL Rates for Multi-Marginal Schrödinger Bridge Surrogates</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151516">Outlier-robust Diffusion Posterior Sampling for Bayesian Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153344">Plug-and-Play ADMM for Inverse Problems with Flow Matching Denoiser</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154341">Posterior Alternative Calibration in Ambiguous Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156090">Predict-Project-Renoise: Sampling Diffusion Models under Hard Constraints</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154746">Principled Design of Diffusion-based Optimizers for Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155015">ReGuidance: Diffusion Steering with Strong Latent Initializations Solves Hard Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154213">Recovery Guarantees for Posterior Sampling of One-Bit Compressed Sensing</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149083">Rethinking Forward Processes for Score-Based Nonlinear Data Assimilation in High Dimensions</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154445">Robust Inference-Time Steering of Protein Diffusion Models via Embedding Optimization</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155034">Slowly Annealed Langevin Dynamics: Theory and Applications to Training-Free Guided Generation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155316">Sparsely-Supervised Data Assimilation via Physics-Informed Schrödinger Bridge</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155130">StainNFT: Curriculum-Gated Multi-Reward Post-Training for Pathology-Faithful Virtual Staining</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148844">Surjective Pseudo-Invertible Neural Networks</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154179">Tempered Guided Diffusion</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153197">Test-Time Sequential Steering of Diffusion Models via Preconditioned Crank-Nicolson</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154289">Test-time Scaling of Diffusions with Flow Maps</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149979">Tunable Latent Generative Priors for Compressed Sensing and Inverse Problems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155544">When Latents Forget Pixels: Restoring Fidelity in Diffusion Transformer Super-Resolution</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155255">Zero-Shot Burst Restoration via Diffusion MAP Inference with Poisson-Gaussian Noise Likelihood</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="generative-modeling-2">Generative modeling (2)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154945">FLUX: Geometry-Aware Longitudinal Flow Matching with Mixture of Experts</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154104">Scaling Generative Foundation Models for Chest Radiography with Rectified Flow Transformers</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="neural-operators-and-pdes-43">Neural operators and PDEs (43)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149091">Capturing Membrane Dynamics and Spike Timing of Human Neurons at Scale using Neural Operators</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149536">GAIA: Geometry-Adaptive Operator Learning for Forward and Inverse Problems</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148644">Breakeven complexity: A new perspective on neural partial differential equation solvers</a></td>
+<td>Oral</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148197">Fast Reconstruction of Exact Maxwell Dynamics from Sparse Data</a></td>
+<td>Spotlight</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139797">ALETHEIA: A Multi-Frequency Eddy Current Pulsed Thermography Dataset for Neural Operator Learning in Nondestructive Testing</a></td>
+<td>Poster, E&amp;D track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156121">Adaptive Coordinate Transforms for Neural Operators</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149265">Adaptive multiscale operator correction via learned spectral subspace and physics-informed optimization.</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150185">Architecture-Embedded Physics Priors for Mitigating Spectral Bias in Physics-Informed Neural Networks</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154120">Born-Preconditioned Learning for Iterative Neural PDE Solvers</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151246">Compute-optimal data scaling for neural surrogates via multi-fidelity training</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152655">Derivative-Informed Training of Neural Operators On-the-Fly via Sketched Tangent Consistency</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153950">Efficient Generative Transformer Operators for Million-Point PDEs</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153867">Energy-Based Operator Learning in Function Space</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139492">GEMS-3D: A Large-Scale 3D Gravity, Electrical, Magnetic, and Seismic Earth Simulation Dataset for Multimodal Geophysical Learning</a></td>
+<td>Poster, E&amp;D track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152787">GIST: Gauge-Invariant Spectral Transformers for Scalable Graph Neural Operators</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150238">Geometry Meets Physics: Data-Efficient Pre-Training for Unstructured Neural PDE Solvers</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153317">Geometry-Aware Post-Hoc Uncertainty Quantification in Operator Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148875">Hybrid Neural World Models for Physical Dynamics</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154682">In-Context Multi-Operator Learning with DeepOSets</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148392">Independent Latents, Robust Neural Operators</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155045">Inpainting physics: self-supervised learning for context-driven fluid simulation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150115">KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155189">Learning Event-to-Field Operators with Query-Time Aggregation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151488">MC^2: Monte Carlo Correction for Fast Elliptic PDE Solving</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152800">Mesh-Free Convolution: Learned Spectral Attenuation and Transport</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156782">Mollifier Layers: Enabling Efficient High-Order Derivatives in Inverse PDE Learning</a></td>
+<td>Poster, Journal track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151113">Neural Harmonic Measure Operator</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148607">Newton-PINet: A fast physics-informed neural network with Newton linearization for meta-learning nonlinear PDEs</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155714">PDE-PFN: Prior-Data Fitted Neural PDE Solver</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148249">PhysGuard: Fisher-Guided Gradient Projection for Sim-to-Real Neural PDE Surrogates</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152965">Physics-Informed Functional Tucker Method with RKHS Factors for Sparse Spatiotemporal Reconstruction</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156055">Physics-Unrolled Neural Operator for Accelerating High-Fidelity Wireless Ray Tracing</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155188">Posterior-First Neural PDE Simulation: Inferring What Downstream Tasks Need from a Single Field</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149558">Reformulating Neural Operators in $d+1$ Dimensions for Embedding Evolution</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150899">Rethinking Attention in Depth for Operator Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150696">SBNO : Schrödinger Bridge Neural Operator for the Forward and Inverse Problems under Missing Information</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151443">Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151664">TENG-BC: Time-Evolving Natural Gradient for High-Accuracy Neural PDE Solvers with General Boundary Conditions</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149126">Tadpole: Autoencoders as Foundation Models for 3D PDEs with Online Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150135">The Alternation Depth Principle for Neural Operator Design</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149253">Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155288">Transolver-GMsFEM: A Hybrid Framework for High-Contrast Multiscale PDEs on Irregular Grids</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151853">Ultra Fast PDE Solving via Physics Guided Few-step Diffusion</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="medical-imaging-60">Medical imaging (60)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139330">A Scientific Claim Stability Framework for Evaluating MRI Morphometry Pipelines</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156020">A Steerable Deep Network for Model-Free Diffusion MRI Registration</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150996">AnaDiffusion: Anatomically Compositional Latent Diffusion for Controllable 3D Brain MRI Generation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151182">Anatomy-Activated Mixture-of-Experts for 3D Medical Vision-Language Pre-training</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154881">Anatomy-Preserving Unpaired Medical Image Translation via Shared Latent Anchoring</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155842">Anatomy-aware Spatio-Temporal Modeling for Echocardiography Segmentation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153534">Beyond Stabilization: Dual-EMA Teachers for Global–Local Semantic Learning in Semi-Supervised Medical Image Segmentation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139162">BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139728">CT-Lesion: A Multi-Region CT Dataset for Co-existing Lesion Segmentation and Detection</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152695">CycleSpectra: Cyclic Motion Spectra for Phase-Queryable 4D Cardiac Reconstruction</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/138982">Different Models, Shared Failures: Auditing Frozen-Encoder Pools for Medical Segmentation</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152656">Echo-SAM: Zero-Shot Learning of Unseen Structures via Medical Knowledge Graph Grounding</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139612">EchoXFlow: A Beamspace Echocardiography Dataset for Cardiac Motion, Flow, and Function</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149185">Efficient Factorized Volume Synthesis with Lifted Inter-Slice Feature Trajectories</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152146">FinAl: Fine-grained Alignment for Detail-Preserving Medical Vision-Language Pretraining</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153442">Fourier Contour Learning for Efficient and Traceable Cardiac MRI Quantification</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150019">GRAPE: Graph-Augmented Prototype Explanations for Interactive Medical Image Diagnosis</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149584">Glance Before You Tell: Anomaly-Guided 3D Radiology Report Generation with Heat-Conduction Slice Encoders</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149904">Knowledge Transfer Scaling Laws for 3D Medical Imaging</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149154">LARGO: Low-Rank Hypernetwork for Handling Missing Modalities</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152974">MID: Mask-Image Distributional Divergence for Evaluating Medical Image Segmentation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152653">Magnetic Resonance Unpaired Image Translation with Pseudometric Schrödinger Bridges</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152136">MedVTok: A General-Purpose Medical Visual Tokenizer</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139654">Not All Spines Are Created Equal: How CT Segmenters Fail on Lumbosacral Transitional Vertebrae</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139232">OpenBrain: An Auditable Generated-Label Release for Whole-Brain MRI Parcellation</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154817">Pan-FM: A Pan-Organ Foundation Model with Saliency-Guided Masking for Missing Robustness</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152318">Parametric Meets Non-parametric: Bridging Dual Prediction Spaces for Semi-supervised Medical Image Segmentation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151640">Pro-$t$-VaDE: Robust Prototype Discovery via Closed-Form Student-$t$ Variational Deep Embedding</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150045">Progressive Signal Calibration for Medical Image Segmentation: Diagnosing and Correcting Structural Misalignment in Training Signals</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139603">REFORM-3D: A Representation-Centric Evaluation Framework for 3D Medical Vision Foundation Models</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149480">RadOmni: Advancing Foundation Model for Non-contrast CT with Omni Radiology Knowledge</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148223">Reinforcement learning enhanced flow matching for reference-based tumor generation on unpaired CT images</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152030">ResFusion: Medical Image Fusion Driven by Implicit-Forward Diffusion and Time-aware Joint Optimization</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155079">Rethinking CT Synthesis through Semantics-Structure Alignment</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148421">SOAR: Semantic Organ-Aware Pretraining for 3D CT Image Understanding</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150217">SliceWorld: A Predictive and Controllable World-State Model for CT Report Generation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151633">SphereFlow: Missing Modality Imputation via Geometric Transport on Hypersphere</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153376">Structure and Semantic-Guided Closed-Loop Medical Image Anomaly Detection via Multi-Agent Collaboration</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150034">Text-Guided Medical Image Segmentation via Residual Aggregation and Dense Alignment Representations</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/138939">U-Bench: A Comprehensive Understanding of U-Net through 100-Variant Benchmarking</a></td>
+<td>Poster, E&amp;D track</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153643">UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148713">Uncertainty Estimation for Pretrained Medical Image Registration Models via Transformation Equivariance</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154671">UniPro: Unified Multi-Mode Medical Image Segmentation from 2D Images to 3D Volumes via Propagation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148294">Variational Wasserstein Model on Riemannian Manifolds for Image Segmentation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151545">What, Where, and Boundary: Hierarchical Cognitive Decomposition for Echocardiography Video Segmentation</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150657">Where to Look Matters: Rethinking Sub-Volume Sampling in 3D Medical Self-supervised Learning</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150548">Why Invariance is Not Enough for Biomedical Domain Generalization and How to Fix It</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151779">3DABSeg: Adaptive 3D Ankle Bone Segmentation with Multiscale Feature Fusion Mixture-of-Experts</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153175">Augmented Equivariant Mesh Networks for Anatomical Segmentation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155064">BAPM: Boundary-Aware Prompt Mining for Training-Free Few-Shot Medical Image Segmentation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152391">Biomedical Acquisition-induced Style Shifts as Mixture Shifts: Style-aware Mixture-of-Experts Multimodal Prompt Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139121">BrainEM: A Large-Scale and Diverse Benchmark for EM Neuron Segmentation in Connectomics</a></td>
+<td>Poster, E&amp;D track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139515">CORAL: A Benchmark for Structure-aware and Brain-wide Neuron Reconstruction in Light Microscopy</a></td>
+<td>Poster, E&amp;D track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154596">Dynamic Representation Modeling for Federated Medical Image Domain Generalization</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149269">Focus, Align, and Diffuse: Time-Series-Aware Keyframe Diffusion for Cardiac Dynamic Synthesis from Sparse Observations</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154081">GLINT: Sparsely Gated Vision-Language Alignment for Fine-Grained Radiology Representations</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149667">Geometry Matters in Packed 3D Attention</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155136">Joint EM Image Super-Resolution and Segmentation with Semantic and Structural Priors</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151266">MedFlowSeg: Flow Matching for Medical Image Segmentation with Frequency-Aware Attention</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148888">Rethinking Contrastive Targets in Radiology Language-Image Pretraining</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="self-supervised-learning-and-world-models-6">Self-supervised learning and world models (6)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155982">Extracting Governing Equations from Latent Dynamics via Multi-View Contrastive Learning</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154476">A World Model of Radiologist Reading for Medical Image Representation Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155178">Breaking feature collapse in self-supervised time series encoders</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149353">Contrast encodes inductive bias: separating slow noise from dynamics in predictive representation learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154825">Learning What's Real: Disentangling Signals and Measurement Artifacts in Multi-Sensor Data, with Applications to Astrophysics</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154831">MotorSense: A Video-EMG Dataset of Motoric Representations for Action Understanding</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="representation-alignment-12">Representation alignment (12)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155371">Attention Alignment Between Humans and Vision-Language Models</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150276">Training Vision Models to Recognize Faces and Emotions Does Not Consistently Improve Neural Alignment</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151594">WASP: Weakly Aligned Spatiotemporal Pairs for Fetal Brain MRI–Ultrasound Learning</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150840">Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds</a></td>
+<td>Oral</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152778">Aligning MLLMs with the Latent Structure of Human Cognition via Behavior-Derived Semantic Dimensions</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152248">Beyond DSA: Conjugacy-based Comparison of Dynamical Systems</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151257">Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/152623">Displacement Geometry Captures Platonic Shared Reality Across Models and Modalities</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149742">RankAlign: Vision-Language Representation Alignment via Rank Transformation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/139798">When Are Multimodal Predictions Biologically Supported? A Diagnostic Evaluation Framework</a></td>
+<td>Poster, E&amp;D track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149570">When to Align, When to Predict: A Phase Diagram for Multimodal Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/155330">Words That Make Language Models Perceive</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="interpretability-6">Interpretability (6)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150770">What do EEG Foundation Models Capture from Human Brain Signals?</a></td>
+<td>Spotlight</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150909">Mechanistic Interpretability of EEG Foundation Models via Sparse Autoencoders</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151242">What Do SAE Features Encode? Evidence from Human Neural Activity</a></td>
+<td>Poster</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150809">Concept-Localized Generative Representations</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148596">Localizing and Repairing Sparse-Prompt Failure in SAM Decoders via Box-to-Point Counterfactual</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154322">OperatorSHAP: Fast and Accurate Shapley Value Estimation for Neural Operators</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="time-series-and-physiology-7">Time series and physiology (7)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149545">ClinStab: Stability-Oriented Learning for Medical Time Series via Dual-Stream Alignment</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149519">Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/154078">From Post-Hoc to Ante-Hoc: Consistently Explainable Semi-Supervised Time Series Classification</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156785">OTIS: Learning High-Quality Time Series Features With Tiny Encoders</a></td>
+<td>Poster, Journal track</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150392">PPG2ECG: Physiology-Guided Latent Rectified Flow for Electro-Hemodynamic PPG-to-ECG Generation</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149070">Remote Photoplethysmography Based on a Skin Reflection Exponential Model</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153559">Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="uncertainty-and-inference-4">Uncertainty and inference (4)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151184">High-dimensional Gaussian Graphical Model Testing for Long-Memory Time Series</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150551">QUTCC: Quantile Uncertainty Training and Conformal Calibration for Imaging Inverse Problems</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/150826">RnR: a meta-solver for causal discovery in undersampled time series data</a></td>
+<td>Poster</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/153392">Mesh Invaiant Infinite Dimensional Adaptive  MCMC for Latent Gaussian Processes</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="vision-and-3d-3">Vision and 3D (3)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149762">BEAST3D: animal behavioral analysis and neural encoding from multi-view video via Gaussian splatting</a></td>
+<td>Oral</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/148822">Bounding Global and Local Compression Error of Signal Parameterizations</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/156085">CD-RCM: Generalizable Continuous-Depth Novel View Synthesis for Reflectance Confocal Microscopy</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="other-2">Other (2)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Type</th>
+<th>Score</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/149511">GEM: A Dual-Scale Architecture for Graph-Level Hierarchical Representation Learning</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td><a href="https://neurips.cc/virtual/2026/poster/151515">GenZ: Hybrid statistical–foundational models for knowledge discovery from real-valued multidimensional targets</a></td>
+<td>Poster</td>
+<td>3.0</td>
+</tr>
+</tbody>
+</table></div>
+<footer>Built 2026-12-06 from the official ICML and NeurIPS listings. Rankings are one reader's judgment from abstracts; check the paper before you cite it.</footer>
+</main>
+
+</body>
+</html>

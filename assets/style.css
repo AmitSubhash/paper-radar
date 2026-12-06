@@ -1,0 +1,101 @@
+:root {
+  --bg: #fbfbfa;
+  --fg: #1d1d1f;
+  --muted: #5f6368;
+  --border: #e2e2e0;
+  --surface: #ffffff;
+  --accent: #2457c5;
+  --oral: #b3261e;
+  --spot: #a05a00;
+  --award: #6a1b9a;
+  --chip: #eef1f8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #131416;
+    --fg: #e8e8e6;
+    --muted: #a0a4aa;
+    --border: #2c2e33;
+    --surface: #1b1c1f;
+    --accent: #8ab4f8;
+    --oral: #f28b82;
+    --spot: #fdd663;
+    --award: #d7aefb;
+    --chip: #24272d;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header.site {
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+header.site nav {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+header.site .brand { font-weight: 700; color: var(--fg); margin-right: 8px; }
+header.site a.active { font-weight: 600; text-decoration: underline; }
+main { max-width: 1180px; margin: 0 auto; padding: 24px 20px 80px; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 0.4em 0 0.5em; }
+h2 { font-size: 1.35rem; margin: 2em 0 0.6em; padding-top: 0.4em; border-top: 1px solid var(--border); }
+h3 { font-size: 1.1rem; margin: 1.6em 0 0.5em; }
+p, li { max-width: 80ch; }
+.lede { color: var(--muted); font-size: 1.05rem; }
+table { border-collapse: collapse; width: 100%; margin: 0.8em 0 1.4em; font-size: 0.93rem; }
+th, td { border-bottom: 1px solid var(--border); padding: 7px 8px; text-align: left; vertical-align: top; }
+th { background: var(--surface); font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+code { background: var(--chip); padding: 1px 5px; border-radius: 4px; font-size: 0.9em; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin: 1em 0 2em; }
+.card { border: 1px solid var(--border); background: var(--surface); border-radius: 10px; padding: 14px 16px; }
+.card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+.card p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+
+/* explorer */
+.controls {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, minmax(120px, 1fr));
+  gap: 10px;
+  align-items: end;
+  margin: 1em 0 0.6em;
+}
+@media (max-width: 800px) { .controls { grid-template-columns: 1fr 1fr; } .controls .q { grid-column: 1 / -1; } }
+.controls label { display: flex; flex-direction: column; font-size: 0.8rem; color: var(--muted); gap: 4px; }
+.controls input[type=search], .controls select {
+  font: inherit; font-size: 0.95rem; padding: 7px 9px; border-radius: 7px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--fg);
+}
+.toggles { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.9rem; margin-bottom: 0.8em; align-items: center; }
+.toggles label { display: inline-flex; gap: 6px; align-items: center; }
+.count { color: var(--muted); font-size: 0.9rem; margin: 0.4em 0 1em; }
+.paper { border-bottom: 1px solid var(--border); padding: 12px 2px; }
+.paper .t { font-weight: 600; font-size: 1.02rem; }
+.paper .meta { color: var(--muted); font-size: 0.86rem; margin-top: 2px; }
+.paper .why { margin-top: 6px; font-size: 0.93rem; }
+.paper details { margin-top: 6px; font-size: 0.9rem; }
+.paper details summary { cursor: pointer; color: var(--accent); }
+.paper details p { color: var(--fg); max-width: 95ch; }
+.badge { display: inline-block; font-size: 0.74rem; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: var(--chip); color: var(--muted); margin-right: 5px; vertical-align: 1px; }
+.badge.oral { color: var(--oral); }
+.badge.spot { color: var(--spot); }
+.badge.award { color: var(--award); }
+.badge.rank { color: var(--accent); }
+.more { margin: 18px 0; font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--fg); cursor: pointer; }
+footer { color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 40px; padding-top: 14px; }
